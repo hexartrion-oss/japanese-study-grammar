@@ -1,0 +1,2141 @@
+{
+  "runs": [
+    {
+      "schema_version": 1,
+      "date": "2026-11-02",
+      "category": "부사",
+      "result": "passed",
+      "run_id": "41520376631",
+      "commit_sha": "c6c0b5908540716193d6ffe92c09c6cb72a55403",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "どうも〜ようだ",
+        "まさか〜とは思わなかった",
+        "よほど〜のか",
+        "いっそ〜ばよかった",
+        "あながち〜とは言えない"
+      ],
+      "attempts_count": 3,
+      "judge_summary": {
+        "ran": 3
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "あえて〜ことにした",
+            "なにも〜なくても",
+            "たとえ〜としても",
+            "せっかく〜のに",
+            "どうせ〜なら"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: たとえ〜としても, どうせ〜なら",
+          "judge_status": "ran",
+          "judge_failed": [
+            "なにも〜なくても"
+          ],
+          "judge_notes": {
+            "なにも〜なくても": "「忘れていなくても」は否定の対象がずれ意味が逆になり文法的に誤り。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "なにも〜なくても",
+              "source": "judge",
+              "sentence": "なにもこんな日に限って傘を忘れていなくても良かったのに、と少し後悔したが、これもまた一興だと自分に言い聞かせた。",
+              "status": "ok",
+              "model": "gemini-2.5-flash",
+              "latency_s": 15.1,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unknown",
+              "basis": "参照可能な出典種別（学位論文・学術論文・新聞記事・新聞の寄稿やコラム）に該当する情報が見つからなかったため。"
+            }
+          ],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "あえて〜ことにした",
+            "なにも〜なくても",
+            "たとえ〜としても",
+            "せっかく〜のに",
+            "どうせ〜なら"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: たとえ〜としても",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "どうも〜ようだ",
+            "まさか〜とは思わなかった",
+            "よほど〜のか",
+            "いっそ〜ばよかった",
+            "あながち〜とは言えない"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": null
+        }
+      ],
+      "topic": "隣人の意外な一面",
+      "passage": "最近、隣に引っ越してきた男性は、どうも人付き合いが苦手なタイプらしい。引っ越しの挨拶に来た時も、目を合わせようとせず、すぐに帰ってしまった。まさか、あんなにぶっきらぼうな人が、実は繊細な心の持ち主だとは思わなかった。ある日、彼の部屋から微かに聞こえてくる音に耳を傾けてみると、どうやらピアノを弾いているようだ。しかも、その音色は驚くほど優しく、プロ顔負けの腕前である。よほど練習熱心なのか、夜遅くまで美しい旋律が響き渡ることもあった。最初は、夜中の演奏に少し迷惑だと感じたが、その音色に心を奪われるうちに、彼の印象は大きく変わっていった。以前、彼が庭で育てている花が枯れかけているのを見かけた時、声をかけるべきか迷ったが、結局何も言えなかったことを少し後悔している。あの時、いっそ「何か手伝いましょうか」と声をかけてみればよかったと、今になって思う。彼の演奏を聴いていると、あながち彼がただの無愛想な人だとは言えない気がしてくる。むしろ、言葉では表現できない感情を、ピアノを通して伝えているのかもしれない。今度、彼に会う機会があれば、勇気を出してピアノの音色について話しかけてみよう。きっと、彼も喜んでくれるだろう。",
+      "usages": [
+        {
+          "pattern": "どうも〜ようだ",
+          "sentence": "最近、隣に引っ越してきた男性は、どうも人付き合いが苦手なタイプらしい。"
+        },
+        {
+          "pattern": "まさか〜とは思わなかった",
+          "sentence": "まさか、あんなにぶっきらぼうな人が、実は繊細な心の持ち主だとは思わなかった。"
+        },
+        {
+          "pattern": "よほど〜のか",
+          "sentence": "よほど練習熱心なのか、夜遅くまで美しい旋律が響き渡ることもあった。"
+        },
+        {
+          "pattern": "いっそ〜ばよかった",
+          "sentence": "あの時、いっそ「何か手伝いましょうか」と声をかけてみればよかったと、今になって思う。"
+        },
+        {
+          "pattern": "あながち〜とは言えない",
+          "sentence": "彼の演奏を聴いていると、あながち彼がただの無愛想な人だとは言えない気がしてくる。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-03",
+      "category": "인용",
+      "result": "failed",
+      "run_id": "41691104741",
+      "commit_sha": "acd86bcc4577ef55740a5da60050c03cea5b8859",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "とか〜とか",
+        "んだって",
+        "そうだ(様態)",
+        "っぽい",
+        "ということだ"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 4
+      },
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "らしい",
+            "みたいだ",
+            "とか(伝聞)",
+            "げだ",
+            "とのことだ"
+          ],
+          "outcome": "failed",
+          "reason": "자연스러움 판정 실패: げだ",
+          "judge_status": "ran",
+          "judge_failed": [
+            "げだ"
+          ],
+          "judge_notes": {
+            "げだ": "名詞「様子」に「のげだ」と接続するのは文法的に誤り。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "げだ",
+              "source": "judge",
+              "sentence": "その時の彼の表情は、少し疲れた様子のげだ、しかしどこか充実しているようにも見えた。",
+              "status": "error",
+              "model": "gemini-2.5-flash",
+              "latency_s": 89.5,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "らしい",
+            "みたいだ",
+            "とか(伝聞)",
+            "げだ",
+            "とのことだ"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: みたいだ, とのことだ",
+          "judge_status": "ran",
+          "judge_failed": [
+            "げだ"
+          ],
+          "judge_notes": {
+            "げだ": "「持っている」のような動詞テ形に「げ」は接続せず、文法的に誤り。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "げだ",
+              "source": "judge",
+              "sentence": "その表情から、自分の店の商品に自信を持っているげだ。",
+              "status": "ok",
+              "model": "gemini-2.5-flash",
+              "latency_s": 31.1,
+              "n_sources": 1,
+              "n_qualified": 0,
+              "hosts": [
+                "gges.xyz"
+              ],
+              "classes": [
+                "other"
+              ],
+              "verdict": "unnatural",
+              "basis": "学術論文の「げ」の用法分析において、動詞の「ている形」への接続例が見られないため。"
+            }
+          ],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "とか〜とか",
+            "んだって",
+            "そうだ(様態)",
+            "っぽい",
+            "ということだ"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: っぽい, ということだ",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "とか〜とか",
+            "んだって",
+            "そうだ(様態)",
+            "っぽい",
+            "ということだ"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: そうだ(様態)",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-04",
+      "category": "강조·역접",
+      "result": "failed",
+      "run_id": "41886090899",
+      "commit_sha": "25a7e64da0cb8fb6b68eda46584593aae2f616ac",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "ものの",
+        "だって",
+        "にしても/にしろ/にせよ",
+        "ながらも",
+        "くせに"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 4
+      },
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "あげく",
+            "さえ",
+            "といっても",
+            "つつも",
+            "までも"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: といっても",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "あげく",
+            "さえ",
+            "といっても",
+            "つつも",
+            "までも"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: さえ, といっても, までも",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "ものの",
+            "だって",
+            "にしても/にしろ/にせよ",
+            "ながらも",
+            "くせに"
+          ],
+          "outcome": "failed",
+          "reason": "문장 수 22개 — 범위(10~20) 벗어남",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "ものの",
+            "だって",
+            "にしても/にしろ/にせよ",
+            "ながらも",
+            "くせに"
+          ],
+          "outcome": "failed",
+          "reason": "구조 조건 미충족: くせに",
+          "judge_status": "ran",
+          "judge_failed": [
+            "ながらも"
+          ],
+          "judge_notes": {
+            "ながらも": "「あるながらも」の接続は誤りで、正しくは「ありながらも」。"
+          },
+          "code_problem_ids": [
+            "くせに"
+          ],
+          "evidence": [
+            {
+              "pattern": "くせに",
+              "source": "code",
+              "sentence": "そんなことを言っていたくせに、いつの間にか新しい趣味に没頭しているとは、本当に勝手なものだと感じた。",
+              "status": "ok",
+              "model": "gemini-2.5-flash",
+              "latency_s": 14.9,
+              "n_sources": 3,
+              "n_qualified": 2,
+              "hosts": [
+                "nijl.ac.jp",
+                "researchmap.jp",
+                "nii.ac.jp"
+              ],
+              "classes": [
+                "academic",
+                "other",
+                "academic"
+              ],
+              "verdict": "natural",
+              "basis": "「くせに」は矛盾に対する批判や不満を表す逆接形式であり、本件の文はそれに合致する。"
+            },
+            {
+              "pattern": "ながらも",
+              "source": "judge",
+              "sentence": "彼はいつも自分勝手なところがあるながらも、どこか憎めない魅力を持っている。",
+              "status": "ok",
+              "model": "gemini-2.5-flash",
+              "latency_s": 40.2,
+              "n_sources": 2,
+              "n_qualified": 1,
+              "hosts": [
+                "hokudai.ac.jp",
+                "jpf.go.jp"
+              ],
+              "classes": [
+                "academic",
+                "other"
+              ],
+              "verdict": "natural",
+              "basis": "「ながらも」は状態性の表現に接続し逆接を表す。"
+            }
+          ],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-05",
+      "category": "비즈니스",
+      "result": "passed",
+      "run_id": "42083680196",
+      "commit_sha": "07b49057971b2226ec2910cefaa9bcda48b02929",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "ばかりに",
+        "にわたって",
+        "一方で",
+        "に沿って",
+        "上で"
+      ],
+      "attempts_count": 3,
+      "judge_summary": {
+        "ran": 3
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "ないことには",
+            "末に",
+            "に関しては",
+            "ことなく",
+            "次第だ"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: に関しては",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "ないことには",
+            "末に",
+            "に関しては",
+            "ことなく",
+            "次第だ"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: ないことには, 末に, ことなく",
+          "judge_status": "ran",
+          "judge_failed": [
+            "ないことには"
+          ],
+          "judge_notes": {
+            "ないことには": "文末が「〜できないだろう」という否定系で終わっていないため。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "ないことには",
+              "source": "judge",
+              "sentence": "大学を卒業して数年が経ち、忙しい日々を送っていたが、ふと実家にある古い手紙のことが気になった。",
+              "status": "ok",
+              "model": "gemini-2.5-flash",
+              "latency_s": 19.4,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unknown",
+              "basis": "文型「ないことには」に関する適切な出典が見つからなかったため。"
+            }
+          ],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "ばかりに",
+            "にわたって",
+            "一方で",
+            "に沿って",
+            "上で"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": null
+        }
+      ],
+      "topic": "新しいプロジェクトの挑戦",
+      "passage": "先日、私は新しいプロジェクトのリーダーを任された。それは、これまで経験したことのない分野での挑戦であり、期待と不安が入り混じっていた。プロジェクトの初期段階では、私たちはまず顧客の要望に沿って、詳細な計画を立てることから始めた。しかし、その計画が完璧だと信じ込んでいたばかりに、途中で予期せぬ問題が発生した際、柔軟な対応ができなかったのだ。結果として、一時的にチーム全体の士気が低下し、プロジェクトの進行が大幅に遅れてしまった。この経験から、どんなに周到な準備をしたとしても、常に変化に対応できる心構えが重要だと痛感した。一方で、チームメンバーは皆、非常に優秀で、それぞれの専門知識を活かし、多岐にわたって問題解決に貢献してくれた。特に印象的だったのは、あるメンバーが徹夜で新しい解決策を考案し、それをチーム全体に共有してくれたことだ。その熱意に触れ、私自身も奮起し、改めてリーダーとしての責任を強く感じた。最終的には、チーム一丸となって困難を乗り越え、無事にプロジェクトを成功させることができた。この成功は、単に目標を達成しただけでなく、チームとしての絆を深め、個々の成長を促す貴重な機会となった。今回の経験を活かし、今後はどんな困難にも冷静に対処できるよう、さらに研鑽を積むつもりだ。そして、次のプロジェクトに取り組む上で、今回の反省点を忘れずに、より良い結果を出したいと考えている。",
+      "usages": [
+        {
+          "pattern": "ばかりに",
+          "sentence": "しかし、その計画が完璧だと信じ込んでいたばかりに、途中で予期せぬ問題が発生した際、柔軟な対応ができなかったのだ。"
+        },
+        {
+          "pattern": "にわたって",
+          "sentence": "一方で、チームメンバーは皆、非常に優秀で、それぞれの専門知識を活かし、多岐にわたって問題解決に貢献してくれた。"
+        },
+        {
+          "pattern": "一方で",
+          "sentence": "一方で、チームメンバーは皆、非常に優秀で、それぞれの専門知識を活かし、多岐にわたって問題解決に貢献してくれた。"
+        },
+        {
+          "pattern": "に沿って",
+          "sentence": "プロジェクトの初期段階では、私たちはまず顧客の要望に沿って、詳細な計画を立てることから始めた。"
+        },
+        {
+          "pattern": "上で",
+          "sentence": "そして、次のプロジェクトに取り組む上で、今回の反省点を忘れずに、より良い結果を出したいと考えている。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-06",
+      "category": "N1문어체",
+      "result": "passed",
+      "run_id": "42264348360",
+      "commit_sha": "9eb03537a9bbc7fae251369e03ffaea90ff400ee",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "をものともせず",
+        "んがために",
+        "べからず",
+        "きらいがある",
+        "を禁じ得ない"
+      ],
+      "attempts_count": 1,
+      "judge_summary": {
+        "ran": 1
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "をものともせず",
+            "んがために",
+            "べからず",
+            "きらいがある",
+            "を禁じ得ない"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "伝統を守る若い陶芸家の挑戦",
+      "passage": "若き陶芸家である新一は、伝統の技術を継承せんがために、日々厳しい修行に励んでいる。現代の若い職人は効率ばかりを極限まで追求するきらいがあるが、彼は地道な作業を大切にしていた。師匠の教えである「妥協するべからず」という言葉を胸に刻み、彼は試行錯誤を重ねていた。ある冬の寒い日、彼は工房の冷え込みをものともせず、始発の前から土に向き合っていた。手がかじかむような寒さの中でも、ろくろを回す彼の眼光は真剣そのものであった。何度失敗しても諦めず、彼は理想の形を追い求め続けた。昼過ぎになり、師匠が温かいお茶を持って工房にやってきた。師匠は完成したばかりの美しい茶碗を静かに手に取り、しばらくの間じっと見つめていた。そして、弟子がここまでの完成度に達したことに驚きを禁じ得ない様子で、深くうなずいた。長年の厳格な指導が実を結んだ瞬間であり、師匠の目にはうっすらと光るものがあった。新一はその師匠の表情を見て、これまでの苦労がすべて報われたのだと心から実感した。彼は静かに一礼し、さらなる高みを目指して再び土を捏ね始めた。",
+      "usages": [
+        {
+          "pattern": "をものともせず",
+          "sentence": "ある冬の寒い日、彼は工房の冷え込みをものともせず、始発の前から土に向き合っていた。"
+        },
+        {
+          "pattern": "んがために",
+          "sentence": "若き陶芸家である新一は、伝統の技術を継承せんがために、日々厳しい修行に励んでいる。"
+        },
+        {
+          "pattern": "べからず",
+          "sentence": "師匠の教えである「妥協するべからず」という言葉を胸に刻み、彼は試行錯誤を重ねていた。"
+        },
+        {
+          "pattern": "きらいがある",
+          "sentence": "現代の若い職人は効率ばかりを極限まで追求するきらいがあるが、彼は地道な作業を大切にしていた。"
+        },
+        {
+          "pattern": "を禁じ得ない",
+          "sentence": "そして、弟子がここまでの完成度に達したことに驚きを禁じ得ない様子で、深くうなずいた。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-09",
+      "category": "부사",
+      "result": "passed",
+      "run_id": "42700141626",
+      "commit_sha": "ae4b8485cab58cc2673157120f1f6fd867e8cb21",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "よほど〜のか",
+        "せめて〜だけでも",
+        "あえて〜ことにした",
+        "かえって〜てしまう",
+        "あながち〜とは言えない"
+      ],
+      "attempts_count": 1,
+      "judge_summary": {
+        "ran": 1
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "よほど〜のか",
+            "せめて〜だけでも",
+            "あえて〜ことにした",
+            "かえって〜てしまう",
+            "あながち〜とは言えない"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "スマホを置いて出かけた週末",
+      "passage": "最近、私は週末にスマホを家に置いて散歩に出かけることにしている。デジタル機器に囲まれた現代の生活に嫌気がさしたからだ。最初は連絡が来ないか不安だったが、あえて通知から離れてみることにした。街を歩いていると、公園のベンチで熱心に本を読んでいる老人を見かけた。彼は周りの騒音にも気づかず、よほどその本が面白いのか、終始笑顔を浮かべていた。普段の私は、移動中も常にスマホでニュースや動画をチェックしている。しかし、情報を早く得ようと焦ると、かえって心が疲れてしまう。老人の姿を見て、私は自分の生活習慣を少し反省した。毎日を完璧に変えるのは無理でも、せめて週末の数時間だけでも静かに過ごしたいものだ。帰り道、カフェによって温かい紅茶を飲みながらぼんやりと外を眺めた。便利な時代になったとはいえ、デジタルから離れる時間はあながち無駄とは言えないだろう。久しぶりに心からリラックスできたような気がした。",
+      "usages": [
+        {
+          "pattern": "よほど〜のか",
+          "sentence": "彼は周りの騒音にも気づかず、よほどその本が面白いのか、終始笑顔を浮かべていた。"
+        },
+        {
+          "pattern": "せめて〜だけでも",
+          "sentence": "毎日を完璧に変えるのは無理でも、せめて週末の数時間だけでも静かに過ごしたいものだ。"
+        },
+        {
+          "pattern": "あえて〜ことにした",
+          "sentence": "最初は連絡が来ないか不安だったが、あえて通知から離れてみることにした。"
+        },
+        {
+          "pattern": "かえって〜てしまう",
+          "sentence": "しかし、情報を早く得ようと焦ると、かえって心が疲れてしまう。"
+        },
+        {
+          "pattern": "あながち〜とは言えない",
+          "sentence": "便利な時代になったとはいえ、デジタルから離れる時間はあながち無駄とは言えないだろう。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-10",
+      "category": "인용",
+      "result": "passed",
+      "run_id": "42874395081",
+      "commit_sha": "c0c0442b6a5de024ffc3945b278f3c1a84763073",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "ようだ",
+        "とのことだ",
+        "らしい",
+        "に決まっている",
+        "そうだ(伝聞)"
+      ],
+      "attempts_count": 1,
+      "judge_summary": {
+        "ran": 1
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "ようだ",
+            "とのことだ",
+            "らしい",
+            "に決まっている",
+            "そうだ(伝聞)"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "街で噂の新しいパン屋",
+      "passage": "最近、駅の近くに新しいパン屋が開店した。近所の人たちの話では、毎朝焼き立てのパンを求めて長い行列ができるそうだ。パンが大好きな私としては、一度行ってみなければならないと思い、今朝早く家を出た。店に着くと、まだ開店直後なのに多くの人が並んでいて、評判通りの人気店のようだ。外は少し肌寒かったが、店内に一歩入ると、焼き立てのパンの香りと暖かい空気に包まれた。店の奥では、店長らしき男性が忙しそうに大きなオーブンを操作していた。友人からの情報によると、この店のクロワッサンは特に絶品とのことだ。実際に買ってみると、外はサクサクで中はフワフワしており、美味しいに決まっている見た目をしていた。一口食べると、バターの豊かな香りが口いっぱいに広がり、思わず笑顔になってしまった。店内で売られていた温かい紅茶と一緒に味わうと、さらに幸せな気分が高まった。聞くところによると、店主はフランスで長年修業を積んだらしい。この素晴らしい味なら、毎朝行列ができる理由も深く納得できる。心も体もすっかり温まり、私はまた週末にこの店を訪れようと心に誓った。",
+      "usages": [
+        {
+          "pattern": "ようだ",
+          "sentence": "店に着くと、まだ開店直後なのに多くの人が並んでいて、評判通りの人気店のようだ。"
+        },
+        {
+          "pattern": "とのことだ",
+          "sentence": "友人からの情報によると、この店のクロワッサンは特に絶品とのことだ。"
+        },
+        {
+          "pattern": "らしい",
+          "sentence": "聞くところによると、店主はフランスで長年修業を積んだらしい。"
+        },
+        {
+          "pattern": "に決まっている",
+          "sentence": "実際に買ってみると、外はサクサクで中はフワフワしており、美味しいに決まっている見た目をしていた。"
+        },
+        {
+          "pattern": "そうだ(伝聞)",
+          "sentence": "近所の人たちの話では、毎朝焼き立てのパンを求めて長い行列ができるそうだ。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-11",
+      "category": "강조·역접",
+      "result": "passed",
+      "run_id": "43075410892",
+      "commit_sha": "6c44869d7ab18d23716d33188387c783857b540e",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "あげく",
+        "くせに",
+        "ながらも",
+        "つつも",
+        "にしても/にしろ/にせよ"
+      ],
+      "attempts_count": 2,
+      "judge_summary": {
+        "ran": 2
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "あげく",
+            "くせに",
+            "ながらも",
+            "つつも",
+            "にしても/にしろ/にせよ"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: ながらも",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "あげく",
+            "くせに",
+            "ながらも",
+            "つつも",
+            "にしても/にしろ/にせよ"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "態度を改めた同僚の話",
+      "passage": "同僚の木村は、自分では何もできないくせに、他人の仕事にばかり文句を言う。彼は「明日から本気で勉強する」と言いつつも、毎晩遅くまでゲームをして遊んでいるような人物だった。私は彼のそうした態度に呆れながらも、同じチームのメンバーとして彼をサポートしようと努めた。それにしても、締め切り直前になっても彼の進捗がゼロなのは本当に困りものだった。先週、彼は自分で提案した新しい企画を一人でやり遂げると周囲に主張した。私の手助けを頑なに拒否し、彼は連日遅くまで残業を重ねて一人で作業を続けた。しかし、無理な計画で作業を進めたあげく、最終的に致命的な計算ミスを犯してしまった。結局、その失敗の後始末はチーム全員で徹夜をして行うことになった。上司から厳しく叱責された彼は、ようやく自分の浅はかさを恥じたようだった。この手痛い経験を経て、彼は自分の実力を謙虚に見つめ直し、同僚の意見を素直に聞くようになった。かつての自分勝手な態度を改め、真摯に業務に取り組む彼の姿を見て、私は少しだけ彼を見直した。どのような理由があるにせよ、過去の過ちから真剣に学び、自分を変えようとする努力は評価されるべきである。",
+      "usages": [
+        {
+          "pattern": "あげく",
+          "sentence": "しかし、無理な計画で作業を進めたあげく、最終的に致命的な計算ミスを犯してしまった。"
+        },
+        {
+          "pattern": "くせに",
+          "sentence": "同僚の木村は、自分では何もできないくせに、他人の仕事にばかり文句を言う。"
+        },
+        {
+          "pattern": "ながらも",
+          "sentence": "私は彼のそうした態度に呆れながらも、同じチームのメンバーとして彼をサポートしようと努めた。"
+        },
+        {
+          "pattern": "つつも",
+          "sentence": "彼は「明日から本気で勉強する」と言いつつも、毎晩遅くまでゲームをして遊んでいるような人物だった。"
+        },
+        {
+          "pattern": "にしても/にしろ/にせよ",
+          "sentence": "それにしても、締め切り直前になっても彼の進捗がゼロなのは本当に困りものだった。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-12",
+      "category": "비즈니스",
+      "result": "passed",
+      "run_id": "43281925837",
+      "commit_sha": "780571e2db1aa6bbb472f90787b360aa7cea6b1a",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "を中心に",
+        "を通じて",
+        "をきっかけに",
+        "に基づいて",
+        "次第だ"
+      ],
+      "attempts_count": 1,
+      "judge_summary": {
+        "call_failed": 1
+      },
+      "final_judge_status": "call_failed",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "を中心に",
+            "を通じて",
+            "をきっかけに",
+            "に基づいて",
+            "次第だ"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "地域とともに歩む陶芸教室",
+      "passage": "私は一年前に会社を退職した。忙しい日常を離れ、自分の時間をもっと大切にしたいと考えた退職をきっかけに、地元の陶芸教室に通い始めた。最初の頃は土の扱いが難しく、思い通りの形にならずに失敗ばかりしていた。しかし、経験豊富な講師の丁寧な指導を通じて、作品づくりの奥深さと楽しさを徐々に知るようになった。この教室では、昔から伝わる伝統的な技法に基づいて、器の形や釉薬の種類を選んでいく。仲間と一緒に作業をする時間は楽しく、寂しかった私の心に温かい希望を与えてくれた。最近では、ベテランの講師を中心に、秋の地域芸術祭に出品するための大きな作品の制作が始まっている。世代を超えた人々が集まり、互いにアイデアを出し合いながら作業に没頭するのは刺激的だ。自分で作り上げた湯呑みで温かいお茶を飲む時間は、日々の疲れを優しく癒やしてくれる。一つの作品を完成させる過程で得た達成感は、私に新しい自信を与えてくれた。芸術祭で自分たちの作品が人々にどう評価されるかは、これからの練習と工夫次第だ。私はこれからも仲間とともに学び続け、手作りの魅力を地域に伝えていきたい。",
+      "usages": [
+        {
+          "pattern": "を中心に",
+          "sentence": "最近では、ベテランの講師を中心に、秋の地域芸術祭に出品するための大きな作品の制作が始まっている。"
+        },
+        {
+          "pattern": "を通じて",
+          "sentence": "しかし、経験豊富な講師の丁寧な指導を通じて、作品づくりの奥深さと楽しさを徐々に知るようになった。"
+        },
+        {
+          "pattern": "をきっかけに",
+          "sentence": "忙しい日常を離れ、自分の時間をもっと大切にしたいと考えた退職をきっかけに、地元の陶芸教室に通い始めた。"
+        },
+        {
+          "pattern": "に基づいて",
+          "sentence": "この教室では、昔から伝わる伝統的な技法に基づいて、器の形や釉薬の種類を選んでいく。"
+        },
+        {
+          "pattern": "次第だ",
+          "sentence": "芸術祭で自分たちの作品が人々にどう評価されるかは、これからの練習と工夫次第だ。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-13",
+      "category": "N1문어체",
+      "result": "passed",
+      "run_id": "43481133881",
+      "commit_sha": "7dd11e5af3a623ef52c99769aa12a179f2020d71",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "なくしては",
+        "からある/からする",
+        "にほかならない",
+        "んがために",
+        "ないまでも"
+      ],
+      "attempts_count": 1,
+      "judge_summary": {
+        "ran": 1
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "なくしては",
+            "からある/からする",
+            "にほかならない",
+            "んがために",
+            "ないまでも"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "伝統を守る職人の誇り",
+      "passage": "現代の生活において、手作りの道具が見直される機会が増えている。特に伝統的な木工品は、使うほどに手に馴染み、心の温かみを感じさせる魅力がある。一人の職人が丹精込めて作る家具は、十万円からする高価な品も少なくない。それでも多くの人が買い求めるのは、そこに長年の経験に裏打ちされた確かな技術があるからにほかならない。機械による大量生産が主流となった今でも、手作業にしか出せない味を求めて工房を訪れる客は絶えない。職人は完璧とまではいかないまでも、妥協のない製品を客に届けようと努力を続けている。納得のいく作品を作り上げんがために、夜遅くまで工房にこもり、木の素材と向き合う日々を送る。その真摯な姿を見ると、ものづくりにかける情熱の深さに心を打たれる。彼らの惜しみない情熱と長年の鍛錬なくしては、このような美しい木工品を生み出すことはできない。時代がどれほど変化しようとも、本物を追求する職人の心は決して色あせることがない。こうした手作りの温かみこそが、私たちの殺伐とした暮らしに潤いを与えてくれるのだ。これからもこの貴重な伝統技術が途絶えることなく、次の世代へと受け継がれていくことを願ってやまない。",
+      "usages": [
+        {
+          "pattern": "なくしては",
+          "sentence": "彼らの惜しみない情熱と長年の鍛錬なくしては、このような美しい木工品を生み出すことはできない。"
+        },
+        {
+          "pattern": "からある/からする",
+          "sentence": "一人の職人が丹精込めて作る家具は、十万円からする高価な品も少なくない。"
+        },
+        {
+          "pattern": "にほかならない",
+          "sentence": "それでも多くの人が買い求めるのは、そこに長年の経験に裏打ちされた確かな技術があるからにほかならない。"
+        },
+        {
+          "pattern": "んがために",
+          "sentence": "納得のいく作品を作り上げんがために、夜遅くまで工房にこもり、木の素材と向き合う日々を送る。"
+        },
+        {
+          "pattern": "ないまでも",
+          "sentence": "職人は完璧とまではいかないまでも、妥協のない製品を客に届けようと努力を続けている。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-16",
+      "category": "부사",
+      "result": "passed",
+      "run_id": "43952785092",
+      "commit_sha": "0686599d26556b729d1ec38b5da041654451db8a",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "どうも〜ようだ",
+        "あえて〜ことにした",
+        "どうにか〜ことができた",
+        "なんとか〜ようにする",
+        "まさか〜とは思わなかった"
+      ],
+      "attempts_count": 2,
+      "judge_summary": {
+        "ran": 2
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "どうも〜ようだ",
+            "あえて〜ことにした",
+            "どうにか〜ことができた",
+            "なんとか〜ようにする",
+            "まさか〜とは思わなかった"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: どうも〜ようだ, なんとか〜ようにする",
+          "judge_status": "ran",
+          "judge_failed": [
+            "なんとか〜ようにする"
+          ],
+          "judge_notes": {
+            "なんとか〜ようにする": "「なんとか」が欠落しており、指定の文型として正しく使用されていない。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "なんとか〜ようにする",
+              "source": "judge",
+              "sentence": "来月からの転勤が決まり、急いで新しい部屋を探さなければならなくなった。",
+              "status": "error",
+              "model": "gemini-2.5-flash",
+              "latency_s": 0.2,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "どうも〜ようだ",
+            "あえて〜ことにした",
+            "どうにか〜ことができた",
+            "なんとか〜ようにする",
+            "まさか〜とは思わなかった"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "大雨の日の出来事",
+      "passage": "今朝は目覚まし時計が鳴らず、いつもよりかなり遅く起きてしまった。外を見ると強い雨が降っており、どうも今日は朝から運が悪いようだ。焦って家を出たものの、駅に着くと事故の影響で電車が完全に止まっていた。タクシー乗り場には長い列ができており、このまま並んでいても大切な発表の時間に間に合いそうにない。そこで私は、濡れるのを覚悟で雨の中をあえて走って隣の駅まで行くことにした。濡れた服のせいで体は冷えてしまったが、諦めずに足を前に動かし続けた。すると、途中で通りかかったトラックの運転手が声をかけてくれ、近くまで乗せてくれたのだった。人の温かい善意のおかげで、発表の会場にどうにか遅刻せずに着くことができた。見知らぬ人が自分を助けてくれるなんて、まさかこんな奇跡のようなことがあるとは思わなかった。無事に発表を終えた後、会場で飲んだ温かいお茶の味が深く心に沁みた。今回の出来事を通じて、危機的状況でも諦めずに全力で行動することの大切さを深く学んだ。今後はどのようなトラブルが起きても慌てないよう、なんとか時間に余裕を持って行動するようにするつもりだ。",
+      "usages": [
+        {
+          "pattern": "どうも〜ようだ",
+          "sentence": "外を見ると強い雨が降っており、どうも今日は朝から運が悪いようだ。"
+        },
+        {
+          "pattern": "あえて〜ことにした",
+          "sentence": "そこで私は、濡れるのを覚悟で雨の中をあえて走って隣の駅まで行くことにした。"
+        },
+        {
+          "pattern": "どうにか〜ことができた",
+          "sentence": "人の温かい善意のおかげで、発表の会場にどうにか遅刻せずに着くことができた。"
+        },
+        {
+          "pattern": "なんとか〜ようにする",
+          "sentence": "今後はどのようなトラブルが起きても慌てないよう、なんとか時間に余裕を持って行動するようにするつもりだ。"
+        },
+        {
+          "pattern": "まさか〜とは思わなかった",
+          "sentence": "見知らぬ人が自分を助けてくれるなんて、まさかこんな奇跡のようなことがあるとは思わなかった。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-17",
+      "category": "인용",
+      "result": "failed",
+      "run_id": "44159059395",
+      "commit_sha": "2a8009f9fae7bd4ef39731d89114ac4d6d30feac",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "に決まっている",
+        "そうだ(伝聞)",
+        "とのことだ",
+        "とか(伝聞)",
+        "そうだ(様態)"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {},
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "に違いない",
+            "由",
+            "ということだ",
+            "っぽい",
+            "げだ"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "に違いない",
+            "由",
+            "ということだ",
+            "っぽい",
+            "げだ"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "に決まっている",
+            "そうだ(伝聞)",
+            "とのことだ",
+            "とか(伝聞)",
+            "そうだ(様態)"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "に決まっている",
+            "そうだ(伝聞)",
+            "とのことだ",
+            "とか(伝聞)",
+            "そうだ(様態)"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-18",
+      "category": "강조·역접",
+      "result": "failed",
+      "run_id": "44377726205",
+      "commit_sha": "f7a98ce5080d6195702ac472afe0825b1a8119f0",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "にしても/にしろ/にせよ",
+        "といっても",
+        "つつも",
+        "にもかかわらず",
+        "なんて"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 1,
+        "call_failed": 1
+      },
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "あげく",
+            "だけに",
+            "くせに",
+            "さえ",
+            "ながらも"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: だけに",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "あげく",
+            "だけに",
+            "くせに",
+            "さえ",
+            "ながらも"
+          ],
+          "outcome": "failed",
+          "reason": "구조 조건 미충족: くせに",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [
+            "くせに"
+          ],
+          "evidence": [
+            {
+              "pattern": "くせに",
+              "source": "code",
+              "sentence": "今回の出張の宿泊先についても「完璧に手配しておく」と胸を張っていたくせに、当日になっても全く予約をしていなかった。",
+              "status": "error",
+              "model": "gemini-2.5-flash",
+              "latency_s": 0.2,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "にしても/にしろ/にせよ",
+            "といっても",
+            "つつも",
+            "にもかかわらず",
+            "なんて"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "にしても/にしろ/にせよ",
+            "といっても",
+            "つつも",
+            "にもかかわらず",
+            "なんて"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-19",
+      "category": "비즈니스",
+      "result": "passed",
+      "run_id": "44596351427",
+      "commit_sha": "47a1c2abd7efbe8b9651aab03abda0f0a823d1cf",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "ないことには",
+        "に関しては",
+        "末に",
+        "ことから",
+        "にわたって"
+      ],
+      "attempts_count": 1,
+      "judge_summary": {
+        "ran": 1
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "ないことには",
+            "に関しては",
+            "末に",
+            "ことから",
+            "にわたって"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "老舗和菓子店の伝統と挑戦",
+      "passage": "創業から百年続く老舗の和菓子店で、新しい商品を開発するプロジェクトが始まった。若手職人の佐藤は、伝統的な味を守りつつも現代の若い世代に受け入れられるような和菓子を作りたいと考えていた。新しい味の提案に関しては、ベテランの職人たちから慎重な意見が多く出された。長い議論の末に、彼は季節の果物を使った新しい大福を試作することにした。試作品を何度も作り直す作業は、数ヶ月にわたって続けられた。最初は生地の柔らかさと餡の甘さのバランスがうまく取れず、彼は深く悩んだ。しかし、実際に客に食べてもらわないことには、本当に愛される商品になるかどうか判断できないと彼は思った。そこで、店内限定で小さな試食会を開き、直接意見を聞くことにした。来店した客から見た目の可愛らしさや控えめな甘さが好評を得たことから、正式に商品化することが決まった。自分のアイデアが形になり、客が笑顔で温かいお茶とともに大福を味わう姿を見て、佐藤は大きな達成感を覚えた。伝統を守るだけでなく、時代に合わせて変化し続けることの大切さを、彼はこの経験を通して学んだ。今後も新しい挑戦を続け、より多くの人に喜ばれる菓子を作り出したいと、彼は心に誓った。",
+      "usages": [
+        {
+          "pattern": "ないことには",
+          "sentence": "しかし、実際に客に食べてもらわないことには、本当に愛される商品になるかどうか判断できないと彼は思った。"
+        },
+        {
+          "pattern": "に関しては",
+          "sentence": "新しい味の提案に関しては、ベテランの職人たちから慎重な意見が多く出された。"
+        },
+        {
+          "pattern": "末に",
+          "sentence": "長い議論の末に、彼は季節の果物を使った新しい大福を試作することにした。"
+        },
+        {
+          "pattern": "ことから",
+          "sentence": "来店した客から見た目の可愛らしさや控えめな甘さが好評を得たことから、正式に商品化することが決まった。"
+        },
+        {
+          "pattern": "にわたって",
+          "sentence": "試作品を何度も作り直す作業は、数ヶ月にわたって続けられた。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-20",
+      "category": "N1문어체",
+      "result": "passed",
+      "run_id": "44797161299",
+      "commit_sha": "8eac8166c2da274b300267c1cf2f118e3b49f679",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "てやまない",
+        "ゆえに",
+        "と相まって",
+        "にかたくない",
+        "にとどまらず"
+      ],
+      "attempts_count": 1,
+      "judge_summary": {
+        "ran": 1
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "てやまない",
+            "ゆえに",
+            "と相まって",
+            "にかたくない",
+            "にとどまらず"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "伝統の技を未来へ繋ぐ若き職人の挑戦",
+      "passage": "京都の古い工房で、若き職人・蓮は日々漆器の制作に励んでいる。彼の丁寧な手仕事によって生み出される器は、洗練された美しさゆえに、国内外から高い評価を受けている。長年培われた職人の伝統技法と、彼の斬新な現代的センスが相まって、他にはない独特の存在感を放つ作品が誕生した。この素晴らしい器が人々の生活を豊かにすることを、彼は願ってやまない。彼の活躍は単に日本国内にとどまらず、海外の展覧会でも大きな注目を集めるようになった。一方で、ここに至るまでの道のりは決して平坦ではなく、幾度となく壁にぶつかって苦悩したことは想像に難くない。弟子入りした当初は、技の難しさに打ちのめされ、自分の才能のなさに失望する毎日だった。しかし、厳しくも情の厚い師匠から贈られた温かい言葉が、彼の折れかけた心を何度も支えたのだった。試行錯誤を繰り返す中で、漆という素材の奥深さに魅了され、彼はものづくりの本当の喜びを見出していった。今日も工房には、静けさの中で研ぎ澄まされた職人の情熱と、道具を扱う心地よい音が響き渡っている。過去の苦労を乗り越えた彼の表情には、今や伝統を背負う者としての確固たる自信と誇りが満ちていた。未来の世代へこの美しい文化を継承するため、彼の挑戦はこれからも続いていくのである。",
+      "usages": [
+        {
+          "pattern": "てやまない",
+          "sentence": "この素晴らしい器が人々の生活を豊かにすることを、彼は願ってやまない。"
+        },
+        {
+          "pattern": "ゆえに",
+          "sentence": "彼の丁寧な手仕事によって生み出される器は、洗練された美しさゆえに、国内外から高い評価を受けている。"
+        },
+        {
+          "pattern": "と相まって",
+          "sentence": "長年培われた職人の伝統技法と、彼の斬新な現代的センスが相まって、他にはない独特の存在感を放つ作品が誕生した。"
+        },
+        {
+          "pattern": "にかたくない",
+          "sentence": "一方で、ここに至るまでの道のりは決して平坦ではなく、幾度となく壁にぶつかって苦悩したことは想像に難くない。"
+        },
+        {
+          "pattern": "にとどまらず",
+          "sentence": "彼の活躍は単に日本国内にとどまらず、海外の展覧会でも大きな注目を集めるようになった。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-23",
+      "category": "부사",
+      "result": "passed",
+      "run_id": "45278376289",
+      "commit_sha": "896a77303b495f1f6b00a02c03cea6eb825f890c",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "なにも〜なくても",
+        "むしろ〜べきだ",
+        "せっかく〜のに",
+        "どうにか〜ことができた",
+        "よほど〜のか"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 3
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "いっそ〜ばよかった",
+            "どうも〜ようだ",
+            "あながち〜とは言えない",
+            "まんざら〜でもない",
+            "どうせ〜なら"
+          ],
+          "outcome": "failed",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "いっそ〜ばよかった",
+            "どうも〜ようだ",
+            "あながち〜とは言えない",
+            "まんざら〜でもない",
+            "どうせ〜なら"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: まんざら〜でもない",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "なにも〜なくても",
+            "むしろ〜べきだ",
+            "せっかく〜のに",
+            "どうにか〜ことができた",
+            "よほど〜のか"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "なにも〜なくても",
+            "むしろ〜べきだ",
+            "せっかく〜のに",
+            "どうにか〜ことができた",
+            "よほど〜のか"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": null
+        }
+      ],
+      "topic": "雨の日のカフェ",
+      "passage": "先週末、楽しみにしていたキャンプが突然の土砂降りでキャンセルになってしまった。せっかく数か月前から入念に準備を進めていたのに、悪天候には勝てなかった。私はひどく落胆し、気分転換のために近所の静かなカフェへ向かった。落ち込んだ気持ちをなだめるように温かい紅茶を注文し、ぼんやりと窓の外を眺めた。カウンターの奥では、新人と思われる店員が何度も失敗しながらコーヒーを淹れていた。練習を見守るマスターは決して叱らず、笑顔で丁寧にコツを教えていた。店員はよほど悔しいのか、時折唇を噛み締めながら何度も挑戦を重ねていた。その熱心な姿をじっと見つめているうちに、自分の後ろ向きな心が少しずつ変化していった。なにも今日という一日を無駄にしてまで落ち込まなくてもいいはずだ。休日が台無しになったと嘆くのではなく、むしろこの時間を自分を見つめ直す好機と捉えるべきだ。バッグから本を取り出して静かに読み進め、どうにか穏やかな気持ちを取り戻すことができた。カフェを出る頃には雨も上がり、冷たい風が爽やかに感じられた。",
+      "usages": [
+        {
+          "pattern": "なにも〜なくても",
+          "sentence": "なにも今日という一日を無駄にしてまで落ち込まなくてもいいはずだ。"
+        },
+        {
+          "pattern": "むしろ〜べきだ",
+          "sentence": "休日が台無しになったと嘆くのではなく、むしろこの時間を自分を見つめ直す好機と捉えるべきだ。"
+        },
+        {
+          "pattern": "せっかく〜のに",
+          "sentence": "せっかく数か月前から入念に準備を進めていたのに、悪天候には勝てなかった。"
+        },
+        {
+          "pattern": "どうにか〜ことができた",
+          "sentence": "バッグから本を取り出して静かに読み進め、どうにか穏やかな気持ちを取り戻すことができた。"
+        },
+        {
+          "pattern": "よほど〜のか",
+          "sentence": "店員はよほど悔しいのか、時折唇を噛み締めながら何度も挑戦を重ねていた。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-24",
+      "category": "인용",
+      "result": "failed",
+      "run_id": "45485833649",
+      "commit_sha": "b82746968f2164adc0449c7e173fdfe219eb827a",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "とか〜とか",
+        "由",
+        "ようだ",
+        "みたいだ",
+        "んじゃないか"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 4
+      },
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "という",
+            "げだ",
+            "に違いない",
+            "そうだ(様態)",
+            "とか(伝聞)"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: げだ",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "という",
+            "げだ",
+            "に違いない",
+            "そうだ(様態)",
+            "とか(伝聞)"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: そうだ(様態)",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "とか〜とか",
+            "由",
+            "ようだ",
+            "みたいだ",
+            "んじゃないか"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: 由, みたいだ",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "とか〜とか",
+            "由",
+            "ようだ",
+            "みたいだ",
+            "んじゃないか"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: みたいだ",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-25",
+      "category": "강조·역접",
+      "result": "passed",
+      "run_id": "45693617800",
+      "commit_sha": "3e463a2e5a74533036a55250b84877326bad7c9b",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "あげく",
+        "にしても/にしろ/にせよ",
+        "すら",
+        "なんて",
+        "といっても"
+      ],
+      "attempts_count": 1,
+      "judge_summary": {
+        "ran": 1
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "あげく",
+            "にしても/にしろ/にせよ",
+            "すら",
+            "なんて",
+            "といっても"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "大失敗の週末手作りパン",
+      "passage": "最近、料理動画を見るのにはまっていて、週末に自分でパンを作ってみることにした。レシピを何度も確認し、材料を慎重に計量して発酵まで進めた。しかし、焼き上がったパンは、まるで石のようにカチカチで硬かった。何時間も苦労して作業したあげく、完成したのが食べられないパンだなんて、本当にがっかりした。初心者といっても、もう少しうまく焼けると思っていただけにショックは大きかった。家族からは「これは鳥の餌にもならないね」と冗談を言われたが、悔しくて笑うことすらできなかった。プロの職人のようにはいかないにせよ、せめて普通に食べられるものを作りたかったのだ。落ち込んでいた私だが、冷めたパンを小さく切ってオーブンで焼き直し、クルトンにしてみた。温かいスープに浮かべて食べてみると、香ばしくて思いのほか美味しかった。失敗したパンが意外な形で美味しく変身したのを見て、私は少し誇らしい気持ちになった。自分の工夫次第で失敗を取り戻せたことが、とても嬉しかったのだ。完璧なパンは焼込めなかったが、この経験のおかげで料理の奥深さを知ることができた。次はもっと上手く焼けるように、また挑戦してみようと思う。",
+      "usages": [
+        {
+          "pattern": "あげく",
+          "sentence": "何時間も苦労して作業したあげく、完成したのが食べられないパンだなんて、本当にがっかりした。"
+        },
+        {
+          "pattern": "にしても/にしろ/にせよ",
+          "sentence": "プロの職人のようにはいかないにせよ、せめて普通に食べられるものを作りたかったのだ。"
+        },
+        {
+          "pattern": "すら",
+          "sentence": "家族からは「これは鳥の餌にもならないね」と冗談を言われたが、悔しくて笑うことすらできなかった。"
+        },
+        {
+          "pattern": "なんて",
+          "sentence": "何時間も苦労して作業したあげく、完成したのが食べられないパンだなんて、本当にがっかりした。"
+        },
+        {
+          "pattern": "といっても",
+          "sentence": "初心者といっても、もう少しうまく焼けると思っていただけにショックは大きかった。"
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-26",
+      "category": "비즈니스",
+      "result": "failed",
+      "run_id": "45887159926",
+      "commit_sha": "b0d7a790dddb146792dc69ed14d941bd066b657d",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "ばかりに",
+        "上で",
+        "に関しては",
+        "次第だ",
+        "に基づいて"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {},
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "ないことには",
+            "にわたって",
+            "として",
+            "に伴って",
+            "を機に"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "ないことには",
+            "にわたって",
+            "として",
+            "に伴って",
+            "を機に"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "ばかりに",
+            "上で",
+            "に関しては",
+            "次第だ",
+            "に基づいて"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "ばかりに",
+            "上で",
+            "に関しては",
+            "次第だ",
+            "に基づいて"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 빈 응답(생성 호출 실패)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": null,
+          "proofread": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-27",
+      "category": "N1문어체",
+      "result": "failed",
+      "run_id": "46058679517",
+      "commit_sha": "fe5d9625d0bd877ba7c4a35aec46dcd7d073c88e",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "なくしては",
+        "を禁じ得ない",
+        "にとどまらず",
+        "べく",
+        "までもなく"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 4
+      },
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "いかんによって",
+            "なりに",
+            "んばかりに",
+            "にたえない",
+            "たる(者)"
+          ],
+          "outcome": "failed",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "いかんによって",
+            "なりに",
+            "んばかりに",
+            "にたえない",
+            "たる(者)"
+          ],
+          "outcome": "failed",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)",
+          "judge_status": "ran",
+          "judge_failed": [
+            "いかんによって"
+          ],
+          "judge_notes": {
+            "いかんによって": "後節に「決まる」「左右される」等の結果の変化を表す言葉がなく不自然なため。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "いかんによって",
+              "source": "judge",
+              "sentence": "この作品の評価いかんによって、彼が一人前の職人として認められる。",
+              "status": "error",
+              "model": "gemini-2.5-flash",
+              "latency_s": 0.2,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "なくしては",
+            "を禁じ得ない",
+            "にとどまらず",
+            "べく",
+            "までもなく"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: までもなく",
+          "judge_status": "ran",
+          "judge_failed": [
+            "を禁じ得ない"
+          ],
+          "judge_notes": {
+            "を禁じ得ない": "驚きという感情は問題ないが「驚きを禁じ得ない」は文法的・動詞の結びつきとして不自然"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "を禁じ得ない",
+              "source": "judge",
+              "sentence": "出来上がった和菓子を一口食べたとき、周囲にいた若い弟子たちの顔には感銘の笑みが浮かび、誰もがその完成度の高さに驚きを禁じ得なかった。",
+              "status": "error",
+              "model": "gemini-2.5-flash",
+              "latency_s": 0.1,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "なくしては",
+            "を禁じ得ない",
+            "にとどまらず",
+            "べく",
+            "までもなく"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: までもなく",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": null
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-30",
+      "category": "부사",
+      "result": "passed",
+      "run_id": "46539830938",
+      "commit_sha": "dc0861e546b317a9f2cbf0a16019112874eb18d5",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "あながち〜とは言えない",
+        "なにも〜なくても",
+        "あえて〜ことにした",
+        "どうも〜ようだ",
+        "かえって〜てしまう"
+      ],
+      "attempts_count": 1,
+      "judge_summary": {
+        "ran": 1
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "あながち〜とは言えない",
+            "なにも〜なくても",
+            "あえて〜ことにした",
+            "どうも〜ようだ",
+            "かえって〜てしまう"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.6-flash",
+          "proofread": []
+        }
+      ],
+      "topic": "雨の日の寄り道",
+      "passage": "昨日のプレゼンで失敗した私は、一日中落ち込んでいた。なにもそこまで自分を責めなくてもいいのに、どうしても気分が晴れなかった。そこで、いつもなら通り過ぎてしまう古い喫茶店に、あえて入ってみることにした。店内は昭和の雰囲気が漂い、どうも店主は静かな時間を大切にしているようだ。注文した温かいブレンドコーヒーを一口飲むと、芳醇な香りが口いっぱいに広がった。気分転換のつもりだったが、静かすぎる雰囲気に少し緊張してしまい、かえって肩が凝ってしまう気もした。しかし、店主がさりげなく微笑みを浮かべて渡してくれたクッキーを味わううちに、心が少しずつ解けていった。完璧を求めるあまり自分を追い詰めていたが、今回の失敗もあながち悪いことばかりだったとは言えないかもしれない。失敗したからこそ、自分の弱点に気づくことができたからだ。コーヒーの温もりを感じながら、私は明日の仕事に向けて静かに深い息を吐いた。店を出るころには、外の風も心なしか心地よく感じられた。遠回りをしたけれど、今日という日は私にとって必要な時間だったのだと思う。",
+      "usages": [
+        {
+          "pattern": "あながち〜とは言えない",
+          "sentence": "完璧を求めるあまり自分を追い詰めていたが、今回の失敗もあながち悪いことばかりだったとは言えないかもしれない。"
+        },
+        {
+          "pattern": "なにも〜なくても",
+          "sentence": "なにもそこまで自分を責めなくてもいいのに、どうしても気分が晴れなかった。"
+        },
+        {
+          "pattern": "あえて〜ことにした",
+          "sentence": "そこで、いつもなら通り過ぎてしまう古い喫茶店に、あえて入ってみることにした。"
+        },
+        {
+          "pattern": "どうも〜ようだ",
+          "sentence": "店内は昭和の雰囲気が漂い、どうも店主は静かな時間を大切にしているようだ。"
+        },
+        {
+          "pattern": "かえって〜てしまう",
+          "sentence": "気分転換のつもりだったが、静かすぎる雰囲気に少し緊張してしまい、かえって肩が凝ってしまう気もした。"
+        }
+      ]
+    }
+  ],
+  "overturned": [
+    {
+      "date": "2026-11-04",
+      "pattern": "くせに",
+      "sentence": "そんなことを言っていたくせに、いつの間にか新しい趣味に没頭しているとは、本当に勝手なものだと感じた。",
+      "direction": "code_ng→web_ok",
+      "judge_note": null,
+      "web_basis": "「くせに」は矛盾に対する批判や不満を表す逆接形式であり、本件の文はそれに合致する。",
+      "hosts": [
+        "nijl.ac.jp",
+        "researchmap.jp",
+        "nii.ac.jp"
+      ],
+      "n_qualified": 2,
+      "run_id": "41886090899",
+      "id": "2026-11-04-くせに-code_ng→web_ok",
+      "status": "candidate"
+    },
+    {
+      "date": "2026-11-04",
+      "pattern": "ながらも",
+      "sentence": "彼はいつも自分勝手なところがあるながらも、どこか憎めない魅力を持っている。",
+      "direction": "judge_ng→web_ok",
+      "judge_note": "「あるながらも」の接続は誤りで、正しくは「ありながらも」。",
+      "web_basis": "「ながらも」は状態性の表現に接続し逆接を表す。",
+      "hosts": [
+        "hokudai.ac.jp",
+        "jpf.go.jp"
+      ],
+      "n_qualified": 1,
+      "run_id": "41886090899",
+      "id": "2026-11-04-ながらも-judge_ng→web_ok",
+      "status": "candidate"
+    }
+  ]
+}

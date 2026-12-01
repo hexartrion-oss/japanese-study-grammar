@@ -1291,88 +1291,604 @@
       ]
     },
     {
-      "date": "2026-10-29",
-      "category": "부사",
+      "date": "2026-11-03",
+      "category": "인용",
       "failures": [
         {
-          "pattern": "まさか〜とは思わなかった",
-          "reason": "문형 누락: どうせ〜なら, まんざら〜でもない"
+          "pattern": "らしい",
+          "reason": "자연스러움 판정 실패: げだ"
         },
         {
-          "pattern": "どうせ〜なら",
-          "reason": "문형 누락: どうせ〜なら, まんざら〜でもない"
+          "pattern": "みたいだ",
+          "reason": "자연스러움 판정 실패: げだ"
         },
         {
-          "pattern": "どうも〜ようだ",
-          "reason": "문형 누락: どうせ〜なら, まんざら〜でもない"
+          "pattern": "とか(伝聞)",
+          "reason": "자연스러움 판정 실패: げだ"
         },
         {
-          "pattern": "まんざら〜でもない",
-          "reason": "문형 누락: どうせ〜なら, まんざら〜でもない"
+          "pattern": "げだ",
+          "reason": "자연스러움 판정 실패: げだ"
         },
         {
-          "pattern": "よほど〜のか",
-          "reason": "문형 누락: どうせ〜なら, まんざら〜でもない"
+          "pattern": "とのことだ",
+          "reason": "자연스러움 판정 실패: げだ"
         },
         {
-          "pattern": "まさか〜とは思わなかった",
-          "reason": "문형 누락: よほど〜のか"
+          "pattern": "らしい",
+          "reason": "문형 누락: みたいだ, とのことだ"
         },
         {
-          "pattern": "どうせ〜なら",
-          "reason": "문형 누락: よほど〜のか"
+          "pattern": "みたいだ",
+          "reason": "문형 누락: みたいだ, とのことだ"
         },
         {
-          "pattern": "どうも〜ようだ",
-          "reason": "문형 누락: よほど〜のか"
+          "pattern": "とか(伝聞)",
+          "reason": "문형 누락: みたいだ, とのことだ"
         },
         {
-          "pattern": "まんざら〜でもない",
-          "reason": "문형 누락: よほど〜のか"
+          "pattern": "げだ",
+          "reason": "문형 누락: みたいだ, とのことだ"
         },
         {
-          "pattern": "よほど〜のか",
-          "reason": "문형 누락: よほど〜のか"
+          "pattern": "とのことだ",
+          "reason": "문형 누락: みたいだ, とのことだ"
         },
         {
-          "pattern": "むしろ〜べきだ",
-          "reason": "문형 누락: なんとか〜ようにする, せっかく〜のに"
+          "pattern": "とか〜とか",
+          "reason": "문형 누락: っぽい, ということだ"
         },
         {
-          "pattern": "なにも〜なくても",
-          "reason": "문형 누락: なんとか〜ようにする, せっかく〜のに"
+          "pattern": "んだって",
+          "reason": "문형 누락: っぽい, ということだ"
         },
         {
-          "pattern": "なんとか〜ようにする",
-          "reason": "문형 누락: なんとか〜ようにする, せっかく〜のに"
+          "pattern": "そうだ(様態)",
+          "reason": "문형 누락: っぽい, ということだ"
         },
         {
-          "pattern": "せめて〜だけでも",
-          "reason": "문형 누락: なんとか〜ようにする, せっかく〜のに"
+          "pattern": "っぽい",
+          "reason": "문형 누락: っぽい, ということだ"
         },
         {
-          "pattern": "せっかく〜のに",
-          "reason": "문형 누락: なんとか〜ようにする, せっかく〜のに"
+          "pattern": "ということだ",
+          "reason": "문형 누락: っぽい, ということだ"
         },
         {
-          "pattern": "むしろ〜べきだ",
-          "reason": "문형 누락: せっかく〜のに"
+          "pattern": "とか〜とか",
+          "reason": "문형 누락: そうだ(様態)"
         },
         {
-          "pattern": "なにも〜なくても",
-          "reason": "문형 누락: せっかく〜のに"
+          "pattern": "んだって",
+          "reason": "문형 누락: そうだ(様態)"
         },
         {
-          "pattern": "なんとか〜ようにする",
-          "reason": "문형 누락: せっかく〜のに"
+          "pattern": "そうだ(様態)",
+          "reason": "문형 누락: そうだ(様態)"
         },
         {
-          "pattern": "せめて〜だけでも",
-          "reason": "문형 누락: せっかく〜のに"
+          "pattern": "っぽい",
+          "reason": "문형 누락: そうだ(様態)"
         },
         {
-          "pattern": "せっかく〜のに",
-          "reason": "문형 누락: せっかく〜のに"
+          "pattern": "ということだ",
+          "reason": "문형 누락: そうだ(様態)"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "category": "강조·역접",
+      "failures": [
+        {
+          "pattern": "あげく",
+          "reason": "문형 누락: といっても"
+        },
+        {
+          "pattern": "さえ",
+          "reason": "문형 누락: といっても"
+        },
+        {
+          "pattern": "といっても",
+          "reason": "문형 누락: といっても"
+        },
+        {
+          "pattern": "つつも",
+          "reason": "문형 누락: といっても"
+        },
+        {
+          "pattern": "までも",
+          "reason": "문형 누락: といっても"
+        },
+        {
+          "pattern": "あげく",
+          "reason": "문형 누락: さえ, といっても, までも"
+        },
+        {
+          "pattern": "さえ",
+          "reason": "문형 누락: さえ, といっても, までも"
+        },
+        {
+          "pattern": "といっても",
+          "reason": "문형 누락: さえ, といっても, までも"
+        },
+        {
+          "pattern": "つつも",
+          "reason": "문형 누락: さえ, といっても, までも"
+        },
+        {
+          "pattern": "までも",
+          "reason": "문형 누락: さえ, といっても, までも"
+        },
+        {
+          "pattern": "ものの",
+          "reason": "문장 수 22개 — 범위(10~20) 벗어남"
+        },
+        {
+          "pattern": "だって",
+          "reason": "문장 수 22개 — 범위(10~20) 벗어남"
+        },
+        {
+          "pattern": "にしても/にしろ/にせよ",
+          "reason": "문장 수 22개 — 범위(10~20) 벗어남"
+        },
+        {
+          "pattern": "ながらも",
+          "reason": "문장 수 22개 — 범위(10~20) 벗어남"
+        },
+        {
+          "pattern": "くせに",
+          "reason": "문장 수 22개 — 범위(10~20) 벗어남"
+        },
+        {
+          "pattern": "ものの",
+          "reason": "구조 조건 미충족: くせに"
+        },
+        {
+          "pattern": "だって",
+          "reason": "구조 조건 미충족: くせに"
+        },
+        {
+          "pattern": "にしても/にしろ/にせよ",
+          "reason": "구조 조건 미충족: くせに"
+        },
+        {
+          "pattern": "ながらも",
+          "reason": "구조 조건 미충족: くせに"
+        },
+        {
+          "pattern": "くせに",
+          "reason": "구조 조건 미충족: くせに"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "category": "인용",
+      "failures": [
+        {
+          "pattern": "に違いない",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "由",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "ということだ",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "っぽい",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "げだ",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "に違いない",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "由",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "ということだ",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "っぽい",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "げだ",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "に決まっている",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "そうだ(伝聞)",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "とのことだ",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "とか(伝聞)",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "そうだ(様態)",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "に決まっている",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "そうだ(伝聞)",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "とのことだ",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "とか(伝聞)",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "そうだ(様態)",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "category": "강조·역접",
+      "failures": [
+        {
+          "pattern": "あげく",
+          "reason": "문형 누락: だけに"
+        },
+        {
+          "pattern": "だけに",
+          "reason": "문형 누락: だけに"
+        },
+        {
+          "pattern": "くせに",
+          "reason": "문형 누락: だけに"
+        },
+        {
+          "pattern": "さえ",
+          "reason": "문형 누락: だけに"
+        },
+        {
+          "pattern": "ながらも",
+          "reason": "문형 누락: だけに"
+        },
+        {
+          "pattern": "あげく",
+          "reason": "구조 조건 미충족: くせに"
+        },
+        {
+          "pattern": "だけに",
+          "reason": "구조 조건 미충족: くせに"
+        },
+        {
+          "pattern": "くせに",
+          "reason": "구조 조건 미충족: くせに"
+        },
+        {
+          "pattern": "さえ",
+          "reason": "구조 조건 미충족: くせに"
+        },
+        {
+          "pattern": "ながらも",
+          "reason": "구조 조건 미충족: くせに"
+        },
+        {
+          "pattern": "にしても/にしろ/にせよ",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "といっても",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "つつも",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "にもかかわらず",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "なんて",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "にしても/にしろ/にせよ",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "といっても",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "つつも",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "にもかかわらず",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "なんて",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "category": "인용",
+      "failures": [
+        {
+          "pattern": "という",
+          "reason": "문형 누락: げだ"
+        },
+        {
+          "pattern": "げだ",
+          "reason": "문형 누락: げだ"
+        },
+        {
+          "pattern": "に違いない",
+          "reason": "문형 누락: げだ"
+        },
+        {
+          "pattern": "そうだ(様態)",
+          "reason": "문형 누락: げだ"
+        },
+        {
+          "pattern": "とか(伝聞)",
+          "reason": "문형 누락: げだ"
+        },
+        {
+          "pattern": "という",
+          "reason": "문형 누락: そうだ(様態)"
+        },
+        {
+          "pattern": "げだ",
+          "reason": "문형 누락: そうだ(様態)"
+        },
+        {
+          "pattern": "に違いない",
+          "reason": "문형 누락: そうだ(様態)"
+        },
+        {
+          "pattern": "そうだ(様態)",
+          "reason": "문형 누락: そうだ(様態)"
+        },
+        {
+          "pattern": "とか(伝聞)",
+          "reason": "문형 누락: そうだ(様態)"
+        },
+        {
+          "pattern": "とか〜とか",
+          "reason": "문형 누락: 由, みたいだ"
+        },
+        {
+          "pattern": "由",
+          "reason": "문형 누락: 由, みたいだ"
+        },
+        {
+          "pattern": "ようだ",
+          "reason": "문형 누락: 由, みたいだ"
+        },
+        {
+          "pattern": "みたいだ",
+          "reason": "문형 누락: 由, みたいだ"
+        },
+        {
+          "pattern": "んじゃないか",
+          "reason": "문형 누락: 由, みたいだ"
+        },
+        {
+          "pattern": "とか〜とか",
+          "reason": "문형 누락: みたいだ"
+        },
+        {
+          "pattern": "由",
+          "reason": "문형 누락: みたいだ"
+        },
+        {
+          "pattern": "ようだ",
+          "reason": "문형 누락: みたいだ"
+        },
+        {
+          "pattern": "みたいだ",
+          "reason": "문형 누락: みたいだ"
+        },
+        {
+          "pattern": "んじゃないか",
+          "reason": "문형 누락: みたいだ"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "category": "비즈니스",
+      "failures": [
+        {
+          "pattern": "ないことには",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "にわたって",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "として",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "に伴って",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "を機に",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "ないことには",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "にわたって",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "として",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "に伴って",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "を機に",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "ばかりに",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "上で",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "に関しては",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "次第だ",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "に基づいて",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "ばかりに",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "上で",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "に関しては",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "次第だ",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        },
+        {
+          "pattern": "に基づいて",
+          "reason": "Gemini 빈 응답(생성 호출 실패)"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "category": "N1문어체",
+      "failures": [
+        {
+          "pattern": "いかんによって",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)"
+        },
+        {
+          "pattern": "なりに",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)"
+        },
+        {
+          "pattern": "んばかりに",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)"
+        },
+        {
+          "pattern": "にたえない",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)"
+        },
+        {
+          "pattern": "たる(者)",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)"
+        },
+        {
+          "pattern": "いかんによって",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)"
+        },
+        {
+          "pattern": "なりに",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)"
+        },
+        {
+          "pattern": "んばかりに",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)"
+        },
+        {
+          "pattern": "にたえない",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)"
+        },
+        {
+          "pattern": "たる(者)",
+          "reason": "생성 중간에 잘림(마지막 문장이 완성되지 않음)"
+        },
+        {
+          "pattern": "なくしては",
+          "reason": "문형 누락: までもなく"
+        },
+        {
+          "pattern": "を禁じ得ない",
+          "reason": "문형 누락: までもなく"
+        },
+        {
+          "pattern": "にとどまらず",
+          "reason": "문형 누락: までもなく"
+        },
+        {
+          "pattern": "べく",
+          "reason": "문형 누락: までもなく"
+        },
+        {
+          "pattern": "までもなく",
+          "reason": "문형 누락: までもなく"
+        },
+        {
+          "pattern": "なくしては",
+          "reason": "문형 누락: までもなく"
+        },
+        {
+          "pattern": "を禁じ得ない",
+          "reason": "문형 누락: までもなく"
+        },
+        {
+          "pattern": "にとどまらず",
+          "reason": "문형 누락: までもなく"
+        },
+        {
+          "pattern": "べく",
+          "reason": "문형 누락: までもなく"
+        },
+        {
+          "pattern": "までもなく",
+          "reason": "문형 누락: までもなく"
         }
       ]
     }
