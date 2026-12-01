@@ -1,0 +1,233 @@
+{
+  "runs": [
+    {
+      "schema_version": 1,
+      "date": "2026-12-01",
+      "category": "N1문어체",
+      "result": "passed",
+      "run_id": "46560926784",
+      "commit_sha": "6a5456c93ed122df7d729971928b675d15459605",
+      "manual": true,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "なくしては",
+        "を禁じ得ない",
+        "と相まって",
+        "べからず",
+        "ゆえに"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 4
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "いかんによって",
+            "んばかりに",
+            "にたえない",
+            "までもなく",
+            "なりに"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: までもなく",
+          "judge_status": "ran",
+          "judge_failed": [
+            "いかんによって",
+            "んばかりに"
+          ],
+          "judge_notes": {
+            "いかんによって": "「集客の多寡のいかんによって」のように名詞と「の」で接続する必要があるため。",
+            "んばかりに": "動詞の未然形に接続するため「包み込むんばかりに」ではなく「包み込まんばかりに」となるため。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "いかんによって",
+              "source": "judge",
+              "sentence": "集客の多寡はいかんによって、その月の売上が大きく左右されるため、常に新しい企画を模索する日々が続いていた。",
+              "status": "ok",
+              "model": "gemini-2.5-flash",
+              "latency_s": 20.1,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unknown",
+              "basis": "参照を許可された出典種別において、当該の文型使用例や言及が見当たらないため。"
+            },
+            {
+              "pattern": "んばかりに",
+              "source": "judge",
+              "sentence": "その香りは、店の扉を開けた途端、客を優しく包み込むんばかりに広がり、訪れる人々を魅了した。",
+              "status": "ok",
+              "model": "gemini-2.5-flash",
+              "latency_s": 16.1,
+              "n_sources": 4,
+              "n_qualified": 0,
+              "hosts": [
+                "bunpro.jp",
+                "edewakaru.com",
+                "nihongokyoshi-net.com",
+                "japaneseexercises.com"
+              ],
+              "classes": [
+                "other",
+                "other",
+                "other",
+                "other"
+              ],
+              "verdict": "natural",
+              "basis": "「んばかりに」は「今にも～しそうなほど」という強い程度や様態を表す。香りが客を包み込むように広がる表現は、その強さや魅力を比喩的に表すものとして自然である。"
+            }
+          ],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": [
+            {
+              "wrong": "包み込むんばかり",
+              "right": "包み込むばかり",
+              "kind": "語彙",
+              "reason": "「包み込むんばかり」は「包み込むばかり」が正しい。"
+            },
+            {
+              "wrong": "あったればこそ",
+              "right": "あればこそ",
+              "kind": "語彙",
+              "reason": "「あったればこそ」は「あればこそ」または「あったからこそ」が正しい。"
+            },
+            {
+              "wrong": "多寡はいかんによって",
+              "right": "多寡によって",
+              "kind": "語彙",
+              "reason": "「多寡」と「いかん」の意味が重複しているため。"
+            }
+          ]
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "いかんによって",
+            "んばかりに",
+            "にたえない",
+            "までもなく",
+            "なりに"
+          ],
+          "outcome": "failed",
+          "reason": "문장 수 21개 — 범위(10~20) 벗어남",
+          "judge_status": "ran",
+          "judge_failed": [
+            "んばかりに",
+            "にたえない",
+            "までもなく"
+          ],
+          "judge_notes": {
+            "んばかりに": "「終わる」ではなく未然形の「終わらんばかりに」とする必要があるため。",
+            "にたえない": "「想像に堪えない」は見るに耐えない等の意味になり、ポジティブな文脈での使用は誤り。",
+            "までもなく": "「〜する必要もない」の意味であり、「作ることなく」の意で用いるのは誤り。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "んばかりに",
+              "source": "judge",
+              "sentence": "その日の帰り道、雨に打たれながら、私はまるで世界が終わるんばかりに肩を落としていた。",
+              "status": "ok",
+              "model": "gemini-2.5-flash",
+              "latency_s": 32.4,
+              "n_sources": 1,
+              "n_qualified": 0,
+              "hosts": [
+                "nack5.co.jp"
+              ],
+              "classes": [
+                "other"
+              ],
+              "verdict": "natural",
+              "basis": "「んばかりに」は誇張表現として極端な状態を表す。本件の文は絶望の極致を比喩的に表現しており自然。"
+            }
+          ],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": [
+            {
+              "wrong": "想像に堪えない",
+              "right": "想像もつかない",
+              "kind": "語彙",
+              "reason": "「堪えない」は耐えられない意味であり、ここでは「想像できない」の意味での使用は誤り。"
+            }
+          ]
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "なくしては",
+            "を禁じ得ない",
+            "と相まって",
+            "べからず",
+            "ゆえに"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: べからず",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "なくしては",
+            "を禁じ得ない",
+            "と相まって",
+            "べからず",
+            "ゆえに"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-2.5-flash",
+          "proofread": null
+        }
+      ],
+      "topic": "古民家カフェの挑戦",
+      "passage": "都会の喧騒を離れ、地方の小さな町で古民家カフェを開業した。長年温めてきた夢ゆえに、並々ならぬ情熱を注ぎ込んだ。しかし、現実は想像以上に厳しく、開店当初は客足が伸び悩んだ。古民家特有の趣と、丁寧に淹れた温かいコーヒーの香りが自慢だったが、それだけでは集客に繋がらなかったのだ。そんなある日、地元のイベントとSNSでの発信が相まって、突如として多くの客が訪れるようになった。特に、手作りの季節限定スイーツが好評を博し、遠方から足を運ぶ客も増えた。連日満席の状態が続き、嬉しい悲鳴を上げながらも、人手不足に悩まされた。この状況を乗り切るには、新たなスタッフの確保なくしては、店の運営を継続できないと痛感した。そこで、地元の人材募集サイトに求人を出したところ、一人の若い女性が応募してきた。彼女はカフェでの勤務経験こそなかったものの、その熱意と明るい人柄に惹かれ、採用を決めた。慣れない仕事に戸惑うこともあったが、彼女は持ち前の真面目さで着実に業務を覚え、店の雰囲気を明るくしてくれた。彼女の成長を見るにつけ、私は深い感動を禁じ得なかった。そして、彼女の働きぶりは、私自身のモチベーションをも高めてくれた。どんな困難があろうとも、諦めるべからず。この古民家カフェは、私と彼女、そして地域の人々の温かい支えによって、これからも成長し続けるだろう。",
+      "usages": [
+        {
+          "pattern": "なくしては",
+          "sentence": "この状況を乗り切るには、新たなスタッフの確保なくしては、店の運営を継続できないと痛感した。"
+        },
+        {
+          "pattern": "を禁じ得ない",
+          "sentence": "彼女の成長を見るにつけ、私は深い感動を禁じ得なかった。"
+        },
+        {
+          "pattern": "と相まって",
+          "sentence": "そんなある日、地元のイベントとSNSでの発信が相まって、突如として多くの客が訪れるようになった。"
+        },
+        {
+          "pattern": "べからず",
+          "sentence": "どんな困難があろうとも、諦めるべからず。"
+        },
+        {
+          "pattern": "ゆえに",
+          "sentence": "長年温めてきた夢ゆえに、並々ならぬ情熱を注ぎ込んだ。"
+        }
+      ]
+    }
+  ],
+  "overturned": []
+}
