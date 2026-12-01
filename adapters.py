@@ -45,6 +45,9 @@ KST = ZoneInfo("Asia/Seoul")
 # 3.6으로 자동 라우팅되므로 3.5와 3.6은 같은 백엔드일 수 있다 — 3.5 종료가 확인되면 3.5를 뺀다.
 GEMINI_MODELS = ["gemini-2.5-flash", "gemini-3.5-flash-lite", "gemini-3-flash-preview",
                  "gemini-3.5-flash", "gemini-3.6-flash"]
+# google-genai 3.x는 기본 API 버전이 v1이라 thinking_config·검색 도구·preview 모델이 400/404가 난다
+# (2026-11-27 실패). 항상 v1beta로 고정한다.
+API_VERSION = "v1beta"
 GENERATE_TIMEOUT_MS = 90_000        # 호출당 타임아웃
 GENERATE_WAIT_BUDGET_S = 180        # generate() 한 번에서 쓰는 429/503 대기 합계 상한
 
@@ -98,7 +101,7 @@ class GeminiLlm:
         self.last_model = None   # 마지막 호출에서 실제로 응답한 모델 id(없으면 None)
 
     def generate(self, prompt: str, temperature: float,
-                 model: str | None = None, max_output_tokens: int = 2200) -> str:
+                 model: str | None = None, max_output_tokens: int = 4096) -> str:
         if not GEMINI_AVAILABLE or not self.api_key:
             return ""
         client = google_genai.Client(api_key=self.api_key)
@@ -118,7 +121,7 @@ class GeminiLlm:
                 try:
                     cfg = {"temperature": temperature,
                            "max_output_tokens": max_output_tokens,
-                           "http_options": genai_types.HttpOptions(timeout=GENERATE_TIMEOUT_MS)}
+                           "http_options": genai_types.HttpOptions(timeout=GENERATE_TIMEOUT_MS, api_version=API_VERSION)}
                     if "2.5" in model_id:
                         cfg["thinking_config"] = genai_types.ThinkingConfig(thinking_budget=0)
                     elif model_id.startswith("gemini-3"):
@@ -181,7 +184,7 @@ class GeminiGroundedEvidence:
             cfg = genai_types.GenerateContentConfig(
                 temperature=0.0,
                 tools=[genai_types.Tool(google_search=genai_types.GoogleSearch())],
-                http_options=genai_types.HttpOptions(timeout=self.timeout_ms),
+                http_options=genai_types.HttpOptions(timeout=self.timeout_ms, api_version=API_VERSION),
             )
             res = client.models.generate_content(model=self.model, contents=prompt, config=cfg)
             return ports.EvidenceResult(

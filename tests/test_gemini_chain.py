@@ -66,6 +66,12 @@ class ChainTests(unittest.TestCase):
         out, llm, calls, _, _ = run(script)
         self.assertEqual((out, llm.last_model), ("본문", "gemini-3-flash-preview-001"))
 
+    def test_api_version_pinned_and_token_budget(self):
+        _, _, calls, _, _ = run({"gemini-2.5-flash": ["x"]})
+        cfg = calls[0][1]
+        self.assertEqual(cfg["http_options"]["api_version"], "v1beta")
+        self.assertEqual(cfg["max_output_tokens"], 4096)
+
     def test_thinking_config_per_family(self):
         _, _, calls, _, _ = run({"gemini-2.5-flash": [""], "gemini-3.5-flash-lite": [""],
                                  "gemini-3-flash-preview": ["x"]})

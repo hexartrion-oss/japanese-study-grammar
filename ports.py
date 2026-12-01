@@ -133,7 +133,7 @@ class Llm(Protocol):
     """
 
     def generate(self, prompt: str, temperature: float,
-                 model: str | None = None, max_output_tokens: int = 2200) -> str: ...
+                 model: str | None = None, max_output_tokens: int = 4096) -> str: ...
 
 
 class Mailer(Protocol):
