@@ -95,7 +95,7 @@ class ScriptedLlm:
         self.calls: list[dict] = []
 
     def generate(self, prompt: str, temperature: float,
-                model: str | None = None, max_output_tokens: int = 2200) -> str:
+                model: str | None = None, max_output_tokens: int = 4096) -> str:
         self.calls.append({"prompt": prompt, "temperature": temperature, "model": model})
         if model is not None:
             return self.judge_pass
