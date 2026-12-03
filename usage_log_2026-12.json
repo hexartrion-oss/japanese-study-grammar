@@ -297,6 +297,136 @@
           "sentence": "だって、人は誰しも一人では生きていけないのだから。"
         }
       ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-12-03",
+      "category": "비즈니스",
+      "result": "failed",
+      "run_id": "47111141096",
+      "commit_sha": "49092c0507d03ac082480b4b62a82529841bb2e5",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "ばかりに",
+        "にとって",
+        "にわたって",
+        "一方で",
+        "をきっかけに"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "call_failed": 4
+      },
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "ないことには",
+            "を機に",
+            "ことなく",
+            "に基づいて",
+            "に伴って"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: ないことには",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "ないことには",
+            "を機に",
+            "ことなく",
+            "に基づいて",
+            "に伴って"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: ないことには, に伴って",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": [
+            {
+              "wrong": "経つ伴って",
+              "right": "経つにつれて",
+              "kind": "助詞",
+              "reason": "名詞ではなく動詞の連体形に「伴って」は接続しないため。"
+            }
+          ]
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "ばかりに",
+            "にとって",
+            "にわたって",
+            "一方で",
+            "をきっかけに"
+          ],
+          "outcome": "failed",
+          "reason": "구조 조건 미충족: ばかりに",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [
+            "ばかりに"
+          ],
+          "evidence": [
+            {
+              "pattern": "ばかりに",
+              "source": "code",
+              "sentence": "仕事が忙しかった<strong>ばかりに</strong>、部屋の片付けや近所の散策を後回しにしてしまい、孤独感に悩まされる日々が続いた。",
+              "status": "quota",
+              "model": "gemini-2.5-flash",
+              "latency_s": 0.2,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "ばかりに",
+            "にとって",
+            "にわたって",
+            "一方で",
+            "をきっかけに"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: にわたって",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        }
+      ]
     }
   ],
   "overturned": []
