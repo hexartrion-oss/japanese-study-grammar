@@ -666,6 +666,151 @@
           "proofread": null
         }
       ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-12-08",
+      "category": "인용",
+      "result": "failed",
+      "run_id": "48173112148",
+      "commit_sha": "1f9685a0233d6a66731ea9c442855e47a3469e30",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "とか〜とか",
+        "みたいだ",
+        "んだって",
+        "ようだ",
+        "らしい"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 4
+      },
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "っぽい",
+            "げだ",
+            "という",
+            "に違いない",
+            "とか(伝聞)"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: っぽい",
+          "judge_status": "ran",
+          "judge_failed": [
+            "げだ",
+            "とか(伝聞)"
+          ],
+          "judge_notes": {
+            "げだ": "「げだ」は名詞を直接修飾できないため「げな様子」とするのが正しい。",
+            "とか(伝聞)": "「ジャムとか」の「とか」は例示であり、伝聞の意味で使われていない。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "げだ",
+              "source": "judge",
+              "sentence": "店員さんは少し緊張しているげだ様子で、一生懸命に接客をしていた。",
+              "status": "quota",
+              "model": "gemini-2.5-flash",
+              "latency_s": 0.1,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": [
+            {
+              "wrong": "緊張しているげだ",
+              "right": "緊張しているげな",
+              "kind": "漢字",
+              "reason": "「げだ」は誤りで、様態を表す助動詞「げだ」ではなく「げだ」の誤用（「げな」または「ようだ」が正しい）。"
+            }
+          ]
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "っぽい",
+            "げだ",
+            "という",
+            "に違いない",
+            "とか(伝聞)"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: っぽい, という, とか(伝聞)",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": [
+            {
+              "wrong": "暖かい",
+              "right": "温かい",
+              "kind": "語彙",
+              "reason": "空気に対しては「暖かい」ではなく「温かい」を使う。"
+            }
+          ]
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "とか〜とか",
+            "みたいだ",
+            "んだって",
+            "ようだ",
+            "らしい"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: とか〜とか",
+          "judge_status": "ran",
+          "judge_failed": [
+            "んだって"
+          ],
+          "judge_notes": {
+            "んだって": "「〜んだって」の直後に引用の助詞「と」が接続しており文法的に不適切。"
+          },
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "とか〜とか",
+            "みたいだ",
+            "んだって",
+            "ようだ",
+            "らしい"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: みたいだ",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        }
+      ]
     }
   ],
   "overturned": []
