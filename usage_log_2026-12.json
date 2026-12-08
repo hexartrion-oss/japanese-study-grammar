@@ -545,6 +545,127 @@
           "sentence": "伝統を守る者たるもの、ただ過去のやり方に固執するのではなく、変化を恐れない柔軟な姿勢が求められる。"
         }
       ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-12-08",
+      "category": "인용",
+      "result": "failed",
+      "run_id": "47951263702",
+      "commit_sha": "8c531c7606eaf7fa6bdd540057b15b39c8f24a75",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "に決まっている",
+        "とのことだ",
+        "そうだ(伝聞)",
+        "んじゃないか",
+        "らしい"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 4
+      },
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "という",
+            "に違いない",
+            "ということだ",
+            "げだ",
+            "そうだ(様態)"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: げだ",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": [
+            {
+              "wrong": "暖かい",
+              "right": "温かい",
+              "kind": "語彙",
+              "reason": "触覚的な温度には「温かい」を用いるため。"
+            },
+            {
+              "wrong": "温かい",
+              "right": "暖かい",
+              "kind": "語彙",
+              "reason": "心情や感情を表す場合は「暖かい」を用いるため。"
+            }
+          ]
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "という",
+            "に違いない",
+            "ということだ",
+            "げだ",
+            "そうだ(様態)"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: ということだ, げだ, そうだ(様態)",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "に決まっている",
+            "とのことだ",
+            "そうだ(伝聞)",
+            "んじゃないか",
+            "らしい"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: そうだ(伝聞)",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {
+            "そうだ(伝聞)": "文章内に使用なし"
+          },
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "に決まっている",
+            "とのことだ",
+            "そうだ(伝聞)",
+            "んじゃないか",
+            "らしい"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: に決まっている, そうだ(伝聞), んじゃないか, らしい",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        }
+      ]
     }
   ],
   "overturned": []
