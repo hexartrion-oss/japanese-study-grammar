@@ -1149,6 +1149,133 @@
           "proofread": null
         }
       ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-12-16",
+      "category": "강조·역접",
+      "result": "failed",
+      "run_id": "49721871737",
+      "commit_sha": "a3a0a5258278a12c2fb8981dd0eb01f3b08f0a9d",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "あげく",
+        "ながらも",
+        "なんて",
+        "だけに",
+        "つつも"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 4
+      },
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "こそ",
+            "さえ",
+            "ものの",
+            "にもかかわらず",
+            "とはいえ"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: こそ",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "こそ",
+            "さえ",
+            "ものの",
+            "にもかかわらず",
+            "とはいえ"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: さえ",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "あげく",
+            "ながらも",
+            "なんて",
+            "だけに",
+            "つつも"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: つつも",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "あげく",
+            "ながらも",
+            "なんて",
+            "だけに",
+            "つつも"
+          ],
+          "outcome": "failed",
+          "reason": "자연스러움 판정 실패: だけに, つつも",
+          "judge_status": "ran",
+          "judge_failed": [
+            "だけに",
+            "つつも"
+          ],
+          "judge_notes": {
+            "だけに": "因果関係が不自然（計画したから重労働になるのではなく重いから重労働）",
+            "つつも": "テキスト中に「言つつも」とあり、正しい文型「言いつつも」になっていないため文法的に誤り"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "だけに",
+              "source": "judge",
+              "sentence": "大きなソファを窓際に動かそうと計画しただけに、なかなかの重労働が予想された。",
+              "status": "quota",
+              "model": "gemini-2.5-flash",
+              "latency_s": 0.1,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        }
+      ]
     }
   ],
   "overturned": []
