@@ -1346,6 +1346,169 @@
           "sentence": "とはいえ、いつまでも布団の中にいるわけにはいかないので、私は冷たい床に足を下ろした。"
         }
       ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-12-17",
+      "category": "비즈니스",
+      "result": "passed",
+      "run_id": "50107915709",
+      "commit_sha": "fae806dfd829a501ecc8466e98d3f6299038fb0d",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "ないことには",
+        "次第だ",
+        "に基づいて",
+        "末に",
+        "を通じて"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "call_failed": 2,
+        "ran": 2
+      },
+      "final_judge_status": "call_failed",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "に沿って",
+            "上で",
+            "一方で",
+            "として",
+            "に伴って"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: 上で",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "に沿って",
+            "上で",
+            "一方で",
+            "として",
+            "に伴って"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: に伴って",
+          "judge_status": "ran",
+          "judge_failed": [
+            "に伴って"
+          ],
+          "judge_notes": {
+            "に伴って": "「具体化する伴って」となっており、「に」が抜けて誤り。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "に伴って",
+              "source": "judge",
+              "sentence": "人口が減少しつつある地方の小さな町で、古い図書館のリニューアル計画が始まった。",
+              "status": "quota",
+              "model": "gemini-2.5-flash",
+              "latency_s": 0.1,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": [
+            {
+              "wrong": "伴って",
+              "right": "に伴って",
+              "kind": "助詞",
+              "reason": "「伴って」の前には助詞「に」が必要なため。"
+            }
+          ]
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "ないことには",
+            "次第だ",
+            "に基づいて",
+            "末に",
+            "を通じて"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: ないことには",
+          "judge_status": "ran",
+          "judge_failed": [
+            "ないことには",
+            "次第だ"
+          ],
+          "judge_notes": {
+            "ないことには": "指定された文型「ないことには」が文章中で使用されていないため。",
+            "次第だ": "「〜できたのは〜次第だ」は主述の対応がおかしく文法的に誤り。"
+          },
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "ないことには",
+            "次第だ",
+            "に基づいて",
+            "末に",
+            "を通じて"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        }
+      ],
+      "topic": "古びたノートと新たな一歩",
+      "passage": "暖かい春の午後、佐藤は自宅の整理整頓をしていた。部屋の隅から、入社当時の古いノートが出てきた。ページをめくると、当時の未熟な自分を思い出して少し恥ずかしくなる。しかし、失敗を重ねながらも懸命に働いてきた日々がそこには記されていた。彼は過去の記録に基づいて、自分の仕事のスタイルを改めて見つめ直した。長い熟考の末に、佐藤は長年温めていた新しい企画を会社に提出することを決めた。日々の業務を通じて、多くの同僚や顧客と信頼関係を築いてきたという自負があった。新しい企画を進めるには周りの協力が不可欠である。彼は、しっかりとした準備を整えないことには、周囲の賛同を得られないと判断した。だからこそ、細部まで綿密な計画を練り上げることに集中したのだ。その結果、上司からも前向きな評価をもらうことができた。すべての努力が実を結び、いよいよ新しい挑戦が始まるのだった。こうして、これまでの歩みが確かな自信へと変わっていった次第だ。",
+      "usages": [
+        {
+          "pattern": "ないことには",
+          "sentence": "彼は、しっかりとした準備を整えないことには、周囲の賛同を得られないと判断した。"
+        },
+        {
+          "pattern": "次第だ",
+          "sentence": "こうして、これまでの歩みが確かな自信へと変わっていった次第だ。"
+        },
+        {
+          "pattern": "に基づいて",
+          "sentence": "彼は過去の記録に基づいて、自分の仕事のスタイルを改めて見つめ直した。"
+        },
+        {
+          "pattern": "末に",
+          "sentence": "長い熟考の末に、佐藤は長年温めていた新しい企画を会社に提出することを決めた。"
+        },
+        {
+          "pattern": "を通じて",
+          "sentence": "日々の業務を通じて、多くの同僚や顧客と信頼関係を築いてきたという自負があった。"
+        }
+      ]
     }
   ],
   "overturned": []
