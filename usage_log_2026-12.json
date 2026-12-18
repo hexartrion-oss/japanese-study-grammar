@@ -1509,6 +1509,161 @@
           "sentence": "日々の業務を通じて、多くの同僚や顧客と信頼関係を築いてきたという自負があった。"
         }
       ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-12-18",
+      "category": "N1문어체",
+      "result": "passed",
+      "run_id": "50339188203",
+      "commit_sha": "dca0d6f59bd8745cb4e7676f6f107db9cf7c5699",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "いかんによって",
+        "にとどまらず",
+        "たる(者)",
+        "にたえない",
+        "にほかならない"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 4
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "からある/からする",
+            "ないまでも",
+            "んがために",
+            "を禁じ得ない",
+            "べく"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: からある/からする",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "からある/からする",
+            "ないまでも",
+            "んがために",
+            "を禁じ得ない",
+            "べく"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: んがために",
+          "judge_status": "ran",
+          "judge_failed": [
+            "からある/からする"
+          ],
+          "judge_notes": {
+            "からある/からする": "「からする」は金額を表す名詞に接続するため、「歴史」に接続するのは誤り。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "からある/からする",
+              "source": "judge",
+              "sentence": "彼らが残した技術や道具は、何十年もの歴史からする重みを静かに物語っている。",
+              "status": "quota",
+              "model": "gemini-2.5-flash",
+              "latency_s": 0.1,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "いかんによって",
+            "にとどまらず",
+            "たる(者)",
+            "にたえない",
+            "にほかならない"
+          ],
+          "outcome": "failed",
+          "reason": "자연스러움 판정 실패: たる(者), にたえない",
+          "judge_status": "ran",
+          "judge_failed": [
+            "たる(者)",
+            "にたえない"
+          ],
+          "judge_notes": {
+            "たる(者)": "代名詞「彼ら」に「たる者」を接続するのは誤り。",
+            "にたえない": "素晴らしい技術力に対し「見るに堪えない（酷くて見られない）」を用いるのは文脈上誤用。"
+          },
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "いかんによって",
+            "にとどまらず",
+            "たる(者)",
+            "にたえない",
+            "にほかならない"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        }
+      ],
+      "topic": "雪山の救助活動と人間の覚悟",
+      "passage": "冬の厳しい寒さが本格的になる季節、私はあるベテラン登山家の講演会に参加した。彼は長年、多くの遭難者を救ってきた実績を持つ人物である。プロの救助隊員たる者、どんな極限状況であっても冷静さを失ってはならないと彼は語り始めた。その言葉には、数々の現場を経験してきた者だけが持つ強い重みがあった。私はそれまで、山岳救助という仕事は単に体力があれば務まるものだと安易に考えていた。しかし、彼の口から語られる実際の現場の過酷さは、私の想像に堪えないほど凄惨を極めるものだった。自然の脅威は人間の力を軽々と凌駕し、一瞬の判断ミスが命取りになる。遭難者の捜索を続けるかどうかは、刻一刻と変わる天候のいかんによって最終的な生死の分かれ目が決まるのだという。その判断を下すリーダーの苦悩は、当事者でなければ決して理解できないだろう。彼は仲間の一人を過去の雪崩で失うという深い悲しみも経験していた。その悲しみは、単に個人の心の傷にとどまらず、救助チーム全体のあり方を大きく変える転機となった。安全管理を徹底し、全員で声を掛け合いながら進む体制を作ったのは、二度と同じ過ちを繰り返さないという強い意志にほかならない。私は彼の真摯な姿と圧倒的な経験談に心を打たれ、自然に対する畏敬の念を新たにした。山に向き合うことは、自分自身の弱さや恐怖に向き合うことでもあると深く気付かされた一日だった。",
+      "usages": [
+        {
+          "pattern": "いかんによって",
+          "sentence": "遭難者の捜索を続けるかどうかは、刻一刻と変わる天候のいかんによって最終的な生死の分かれ目が決まるのだという。"
+        },
+        {
+          "pattern": "にとどまらず",
+          "sentence": "その悲しみは、単に個人の心の傷にとどまらず、救助チーム全体のあり方を大きく変える転機となった。"
+        },
+        {
+          "pattern": "たる(者)",
+          "sentence": "プロの救助隊員たる者、どんな極限状況であっても冷静さを失ってはならないと彼は語り始めた。"
+        },
+        {
+          "pattern": "にたえない",
+          "sentence": "しかし、彼の口から語られる実際の現場の過酷さは、私の想像に堪えないほど凄惨を極めるものだった。"
+        },
+        {
+          "pattern": "にほかならない",
+          "sentence": "安全管理を徹底し、全員で声を掛け合いながら進む体制を作ったのは、二度と同じ過ちを繰り返さないという強い意志にほかならない。"
+        }
+      ]
     }
   ],
   "overturned": []
