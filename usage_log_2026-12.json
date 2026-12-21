@@ -1664,6 +1664,119 @@
           "sentence": "安全管理を徹底し、全員で声を掛け合いながら進む体制を作ったのは、二度と同じ過ちを繰り返さないという強い意志にほかならない。"
         }
       ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-12-21",
+      "category": "부사",
+      "result": "failed",
+      "run_id": "50886397343",
+      "commit_sha": "378f0727a4cec1b7d55eec733910c7d38ab419c5",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "まんざら〜でもない",
+        "よほど〜のか",
+        "かえって〜てしまう",
+        "せめて〜だけでも",
+        "いっそ〜ばよかった"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "call_failed": 4
+      },
+      "final_judge_status": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "たとえ〜としても",
+            "なんとか〜ようにする",
+            "どうせ〜なら",
+            "あながち〜とは言えない",
+            "どうにか〜ことができた"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: なんとか〜ようにする",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": [
+            {
+              "wrong": "暖かい",
+              "right": "温かい",
+              "kind": "語彙",
+              "reason": "空気に対しては「温かい」を使用するため。"
+            }
+          ]
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "たとえ〜としても",
+            "なんとか〜ようにする",
+            "どうせ〜なら",
+            "あながち〜とは言えない",
+            "どうにか〜ことができた"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: たとえ〜としても",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": []
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "まんざら〜でもない",
+            "よほど〜のか",
+            "かえって〜てしまう",
+            "せめて〜だけでも",
+            "いっそ〜ばよかった"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: まんざら〜でもない, いっそ〜ばよかった",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "まんざら〜でもない",
+            "よほど〜のか",
+            "かえって〜てしまう",
+            "せめて〜だけでも",
+            "いっそ〜ばよかった"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: まんざら〜でもない, かえって〜てしまう",
+          "judge_status": "call_failed",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        }
+      ]
     }
   ],
   "overturned": []
