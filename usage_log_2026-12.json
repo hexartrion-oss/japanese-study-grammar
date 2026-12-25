@@ -2091,6 +2091,168 @@
           "sentence": "「ここの一杯は、私にとって毎日の生活の中で一番ホッとする大切な時間なのよ」と言ってくれたのだ。"
         }
       ]
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-12-25",
+      "category": "N1문어체",
+      "result": "passed",
+      "run_id": "51821696597",
+      "commit_sha": "f547def3112cdaf12a12c8b945eb69e9afa0085f",
+      "manual": false,
+      "rules_version": "2026-10-20-p3",
+      "evidence_mode": "shadow",
+      "judge_model": "gemini-3.5-flash",
+      "patterns": [
+        "なくしては",
+        "をものともせず",
+        "にたえない",
+        "たる(者)",
+        "からある/からする"
+      ],
+      "attempts_count": 4,
+      "judge_summary": {
+        "ran": 3
+      },
+      "final_judge_status": "ran",
+      "attempts": [
+        {
+          "attempt": 1,
+          "temperature": 0.7,
+          "patterns": [
+            "べく",
+            "てやまない",
+            "ないまでも",
+            "んばかりに",
+            "ゆえに"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: んばかりに",
+          "judge_status": "ran",
+          "judge_failed": [
+            "んばかりに",
+            "ゆえに"
+          ],
+          "judge_notes": {
+            "んばかりに": "文章内に使用されていないため。",
+            "ゆえに": "動詞に「がゆえに」を接続するのは文法的に誤り（正しくは「飲まれるゆえに」）。"
+          },
+          "code_problem_ids": [],
+          "evidence": [
+            {
+              "pattern": "んばかりに",
+              "source": "judge",
+              "sentence": "午後の穏やかな日差しが差し込む静かなカフェの窓辺で、私は冷え切った手を温めるために温かいコーヒーのマグカップを両手でしっかりと包み込んでいた。",
+              "status": "quota",
+              "model": "gemini-2.5-flash",
+              "latency_s": 0.1,
+              "n_sources": 0,
+              "n_qualified": 0,
+              "hosts": [],
+              "classes": [],
+              "verdict": "unavailable",
+              "basis": ""
+            }
+          ],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": []
+        },
+        {
+          "attempt": 2,
+          "temperature": 0.6,
+          "patterns": [
+            "べく",
+            "てやまない",
+            "ないまでも",
+            "んばかりに",
+            "ゆえに"
+          ],
+          "outcome": "failed",
+          "reason": "Gemini 출력 파싱 실패(--- 구분자 없음)",
+          "judge_status": null,
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        },
+        {
+          "attempt": 3,
+          "temperature": 0.4,
+          "patterns": [
+            "なくしては",
+            "をものともせず",
+            "にたえない",
+            "たる(者)",
+            "からある/からする"
+          ],
+          "outcome": "failed",
+          "reason": "문형 누락: たる(者)",
+          "judge_status": "ran",
+          "judge_failed": [
+            "にたえない"
+          ],
+          "judge_notes": {
+            "にたえない": "本文では「思い出すと見るに堪えない」と誤った文脈で使用されているため。"
+          },
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": [
+            {
+              "wrong": "見るに堪えない",
+              "right": "思い出すに耐えない",
+              "kind": "語彙",
+              "reason": "「見るに堪えない」の使い方が誤っているため。"
+            }
+          ]
+        },
+        {
+          "attempt": 4,
+          "temperature": 0.2,
+          "patterns": [
+            "なくしては",
+            "をものともせず",
+            "にたえない",
+            "たる(者)",
+            "からある/からする"
+          ],
+          "outcome": "passed",
+          "reason": "",
+          "judge_status": "ran",
+          "judge_failed": [],
+          "judge_notes": {},
+          "code_problem_ids": [],
+          "evidence": [],
+          "gen_model": "gemini-3.5-flash-lite",
+          "proofread": null
+        }
+      ],
+      "topic": "真冬の富士山登山への挑戦",
+      "passage": "先月の週末、私は長年の夢であった冬の富士山頂を目指すことにした。厳しい冬の気候をものともせず、多くの登山者が早朝から険しい登山道に足を踏み入れていた。私も防寒対策を万全にし、暖かいダウンジャケットに身を包んで一歩一歩進んでいった。五合目を過ぎると、標高が上がるにつれて風が強くなり、気温が急激に下がってきた。用意してきた温かいお茶を水筒から一口飲んで、冷え切った体を内側から温め直す。山の天気は変わりやすく、途中で猛吹雪に見舞われて視界が完全に閉ざされてしまった。その時、雪に足をとられて滑落しそうになり、自然の恐ろしさを目の当たりにする。この大自然の脅威を前にして、人間の無力さを思い知らされ、一時は引き返そうかとも本気で悩んだ。しかし、ここで諦めてしまっては、ここまで支えてくれた仲間たちの信頼を裏切ることになる。プロの山岳ガイドたる者、どんな困難な状況であっても決して弱音を吐いてはならないのだと思い直した。その強い決意が私の背中を押してくれ、再び一歩ずつ前へと進む気力が湧いてきた。山頂までの道のりは1000メートルからある急斜面であり、想像に堪えないほどの過酷な試練だった。何時間も歩き続け、ついに目の前に雲を突き抜けるような山頂の景色が広がってきた。あの時、適切な判断力と強い精神力なくしては、この感動的な頂上到達は成し得なかったに違いない。",
+      "usages": [
+        {
+          "pattern": "なくしては",
+          "sentence": "あの時、適切な判断力と強い精神力なくしては、この感動的な頂上到達は成し得なかったに違いない。"
+        },
+        {
+          "pattern": "をものともせず",
+          "sentence": "厳しい冬の気候をものともせず、多くの登山者が早朝から険しい登山道に足を踏み入れていた。"
+        },
+        {
+          "pattern": "にたえない",
+          "sentence": "山頂までの道のりは1000メートルからある急斜面であり、想像に堪えないほどの過酷な試練だった。"
+        },
+        {
+          "pattern": "たる(者)",
+          "sentence": "プロの山岳ガイドたる者、どんな困難な状況であっても決して弱音を吐いてはならないのだと思い直した。"
+        },
+        {
+          "pattern": "からある/からする",
+          "sentence": "山頂までの道のりは1000メートルからある急斜面であり、想像に堪えないほどの過酷な試練だった。"
+        }
+      ]
     }
   ],
   "overturned": []
